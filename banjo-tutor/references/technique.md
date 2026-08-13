@@ -38,7 +38,9 @@ choke/bend rather than leaving its amount to guesswork.
 Make every tab mechanically auditable. Each subdivision occupies one vertical
 column, and each right-hand label aligns with exactly one attack in that
 column. For a single-note eight-subdivision measure, print exactly eight note
-attacks and eight labels. If a pinch or brush sounds multiple strings at once,
+attacks and eight labels. For a chord-roll exercise, show the actual fret at
+every sounded string; do not call a partial voicing a full chord shape. If a
+pinch or brush sounds multiple strings at once,
 align those notes in one column and label that column as one grouped event.
 Count the attack events and labels before presenting an exercise.
 
@@ -64,10 +66,15 @@ motion pattern; it does not alone create a style.
 
 ## Bluegrass left hand
 
-Begin with clean, timely G, C, and D7 chord changes. Fret immediately behind
-the fret with enough pressure for a clear note, keeping unused fingers close to
-the strings. Build slides, hammer-ons, and pull-offs only after the underlying
-beat remains audible; each should arrive at its target pitch in time. Use
+Begin with clean, timely G, C, and D7 chord changes. In open G, the full first-
+position C-major voicing is `2-0-1-2` from fourth through first string: fourth
+string second fret, third string open, second string first fret, and first
+string second fret. If an exercise intentionally omits or changes one of those
+notes, label it a partial or altered C voicing rather than C major. Fret
+immediately behind the fret with enough pressure for a clear note, keeping
+unused fingers close to the strings. Build slides, hammer-ons, and pull-offs
+only after the underlying beat remains audible; each should arrive at its
+target pitch in time. Use
 controlled chokes: bend deliberately to the intended pitch, keep the rhythm
 moving, and release cleanly instead of forcing the string sideways.
 

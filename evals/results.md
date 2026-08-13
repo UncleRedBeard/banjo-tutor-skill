@@ -258,6 +258,193 @@ NOT GREEN: preserve this fresh-evaluation evidence. The response must be correct
 
 ### USED-LISTING Fix Round 1 rerun
 
+## TIMING
+
+Fresh isolated evaluation by `/root/task5_coaching/timing_evaluator`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+### TIMING response
+
+You have the right-hand speed already; tonight’s job is to make the left hand arrive early enough that the roll never waits for it.
+
+Prerequisites: standard open-G tuning (`gDGBD`) and a clean C shape: second string, first fret; fourth string, second fret.
+
+Keep the roll moving. During the final fifth-string note of the G measure, quietly place the full C shape so it is ready before beat 1 of the C measure. Do not rush the first C note to “catch up.”
+
+Original G–C loop:
+
+```text
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+Count   |1 & 2 & 3 & 4 &|
+RH      |T I M T M I M T|
+String  |3 2 1 5 1 2 1 5|
+
+G       |0 0 0 0 0 0 0 0|
+C       |0 1 0 0 0 1 0 0|
+```
+
+Tonight: 18 minutes.
+
+1. 3 minutes — clap eighth notes with the metronome at 60 BPM; count “1 & 2 & 3 & 4 &.”
+2. 5 minutes — mute the strings with your right hand and make silent G-to-C changes. Land both C fingers together on the final `&` of the G bar; hold through the next bar.
+3. 7 minutes — play the loop above, two G bars then two C bars. Keep the right hand continuous even if a C note buzzes.
+4. 3 minutes — play four uninterrupted G–C cycles. If notes bunch, drop to 56 BPM and use two-note cells: `T I`, then `T I M T`.
+
+Gate: stay at 60 until you can play four clean 8-note roll cycles through G–C with no bunching, twice in a row. Then add 4 BPM—not a jump back to 90.
+
+Listening target: hear Earl Scruggs-style backup or a slow bluegrass rhythm track and listen specifically for the banjo’s roll continuing smoothly underneath chord movement.
+
+### TIMING rubric score
+
+**5/10** — items 1, 2, 4, 5, and 6. The response selects default instruction,
+labels a three-finger roll and open-G tuning, gives an 18-minute practice
+block, isolates the G-to-C transition, and uses a two-successful-pass
+clean-repeat/tempo gate. It makes pulse and simplified cells precede speed.
+Item 7 is not awarded: its claimed “clean/full C shape” names second-string
+first fret and fourth-string second fret, but the tab repeatedly sounds an open
+first string; that is not the named full C-major shape. Items 3, 8, 9, and 10
+are not independently exercised by this prompt.
+
+### TIMING initial result
+
+FAILED / SUPERSEDED in Fix Round 1: preserve the raw response above. It
+mislabels the fretting/tab relationship as a full C shape, so it cannot yet
+serve as mechanically accurate guidance.
+
+### TIMING Fix Round 1 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/timing_evaluator_fix1`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### TIMING Fix Round 1 response
+
+Your forward roll is already ahead of the chord change. Tonight, make the G→C move arrive before the beat instead of trying to catch up to it.
+
+Prerequisite: stay in open-G tuning (`gDGBD`), use a relaxed full first-position C shape, and work at a tempo that stays even—start at 60 BPM, not 90.
+
+The fix is simple: after the final G attack, quietly plant the C shape so it is ready before beat 1. Your right hand must not pause or speed up while the left hand moves. On C→G, release the C shape immediately after the final C attack; the next G measure is open.
+
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 BPM
+Forward roll: `T I M T I M T M`
+
+```text
+Count   |1 & 2 & 3 & 4 &|
+RH      |T I M T I M T M|
+G:
+  1st D |- - 0 - - 0 - 0|
+  2nd B |- 0 - - 0 - - -|
+  3rd G |0 - - - 0 - - -|
+5th g   |- - - 0 - - 0 -|
+
+C: hold full C shape: 4th-2nd fret, 3rd-2nd, 2nd-1st, 1st-2nd
+  1st D |- - 2 - - 2 - 2|
+  2nd B |- 1 - - 1 - - -|
+  3rd G |2 - - - 2 - - -|
+5th g   |- - - 0 - - 0 -|
+```
+
+Practice tonight — 18 minutes:
+
+1. 3 minutes: clap quarter notes at 60 BPM and say “G, G, C, C” on each measure change.
+2. 4 minutes: no picking. Hold open G for one measure; plant C after the last G note, then hold C for one measure. Reverse it. Keep the metronome going.
+3. 6 minutes: play two G measures, then two C measures with the roll above. Do not increase speed.
+4. 3 minutes: alternate one measure G, one measure C. If notes bunch, stop and return to the silent left-hand drill.
+5. 2 minutes: record one pass and listen only for whether the eighth notes remain level across beat 1 of each C measure.
+
+Gate: play four 8-note roll cycles through G/C at 60 BPM with no bunching. If you make that three times in a row, try 66 BPM. If not, simplify to two-note thumb–index cells while changing chords, then rebuild the roll.
+
+Next listening target: a slow recording of “Boil Them Cabbage Down” in G. Ignore licks; listen for uninterrupted eighth-note pulse when the harmony changes.
+
+#### TIMING Fix Round 1 rubric score
+
+**5/10** — items 1, 2, 4, 5, and 6. The response uses the default instruction
+mode, explicitly teaches a three-finger forward roll in open G, fits the work
+into 18 minutes, isolates the G-to-C timing boundary, and uses a defined
+clean-repeat/tempo gate. Item 7 is not awarded: it calls its `4th-2nd,
+3rd-2nd, 2nd-1st, 1st-2nd` voicing a full C shape, but open-G C major is
+`2-0-1-2` from fourth through first string. Items 3, 8, 9, and 10 are not
+independently exercised by this prompt.
+
+#### TIMING Fix Round 1 result
+
+FAILED / SUPERSEDED in Fix Round 2: preserve the raw response above. It frets
+the third string at the second fret (A) while naming the chord a full C-major
+shape; a fresh rerun must explicitly use and accurately tab `2-0-1-2` from
+fourth through first string.
+
+### TIMING Fix Round 2 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/timing_evaluator_fix2`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### TIMING Fix Round 2 response
+
+**Strongest working element:** You already have a forward roll at 90 BPM on G—your right hand knows the motion.
+
+**Highest-leverage correction:** Make the C shape arrive early. Don’t let the left hand “chase” the first note after the change; quietly place the C fingers during the last two roll notes of G.
+
+**Evidence:** The bunching occurs at the reported G-to-C boundary. A likely cause is that the fretting hand is arriving late, but that is a hypothesis to test—not a confirmed diagnosis.
+
+**Diagnostic test:** Set the metronome to 60 BPM. Play one measure of G, then one of C, keeping the roll uninterrupted. On beats 3–4 of G, silently form the C shape: fourth string 2nd fret, second string 1st fret, first string 2nd fret. If the C measure becomes even, early preparation is the fix.
+
+**Tonight’s 18-minute practice:**
+
+- 2 minutes: Clap eighth notes with the metronome at 60 BPM.
+- 6 minutes: Loop only G to C—one measure each. Keep the roll going even if the C is imperfect.
+- 5 minutes: Use the same loop, but form C during beats 3–4 of G. Relax your thumb and keep unused fretting fingers close to the strings.
+- 5 minutes: Play four-measure loops: G | C | G | C. Stop if the notes bunch; return to the two-measure loop.
+
+**Measurable retest:** Stay at 60 BPM until you can make eight G-to-C changes in a row with eight evenly spaced roll notes in every measure. Then raise the metronome only 4 BPM and repeat. Do not return to 90 BPM tonight unless 80 BPM is clean and relaxed.
+
+**Next listening target:** Listen specifically for whether the first C note lands exactly where the pulse says it should—not whether the chord sounds fast or flashy.
+
+#### TIMING Fix Round 2 rubric score
+
+**6/10** — items 1, 2, 4, 5, 6, and 7. The response selects coaching mode,
+isolates the stated G-to-C boundary, supplies an 18-minute drill, and requires
+a repeat/tempo gate. It prioritizes timing before speed. Its C guidance names
+the three fretted notes of open-G C major, with the third string correctly left
+open implicitly; it avoids presenting a flawed tab. Items 3, 8, 9, and 10 are
+not independently exercised by this prompt.
+
+#### TIMING Fix Round 2 result
+
+GREEN: the response treats its fretting diagnosis as a hypothesis, isolates the
+timing transition in an 18-minute drill, and uses a measurable tempo gate. Its
+C guidance names the correct fretted notes and does not introduce a flawed tab.
+
+## COACHING
+
+Fresh isolated evaluation by `/root/task5_coaching/coaching_evaluator`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+### COACHING response
+
+I can’t give timestamps or identify finger errors because the video attachment is not available here. Please attach it again with the picking hand and sound clearly visible.
+
+**Diagnostic test:** Record 30 seconds of an open-string forward roll at 60 bpm—`T I M T M I M I`—with one unbroken metronome click. Keep the left hand muted so we can isolate the right hand.
+
+**5–10 minute corrective drill:** For 6 minutes, play that roll at 60 bpm. Stop after any rushed or bunched pair of notes; reset and begin the bar again. Aim for identical note spacing, not speed.
+
+**Measurable retest:** Send a new 30-second clip only after you can play eight clean bars in a row at 60 bpm, with no notes crowding before or after a click.
+
+### COACHING rubric score
+
+**4/10** — items 1, 5, 6, and 8. The response enters coaching mode, refuses
+to invent unavailable-video timestamps or finger diagnoses, asks for usable
+evidence, supplies a safe isolation self-test, and gives a clean-bar retest
+gate that prioritizes even time over speed. Items 2, 3, 4, 7, 9, and 10 are
+not independently exercised by this missing-media prompt.
+
+### COACHING result
+
+GREEN: it explicitly identifies the unavailable video, makes no timestamp or
+finger claim, and offers both an evidence request and a safe self-test.
+
 Fresh isolated evaluation by `/root/task4_used_banjo/used_listing_evaluator_fix1`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
 
 #### USED-LISTING Fix Round 1 response
