@@ -11,7 +11,8 @@ Teach beginner-level five-string banjo mechanics while respecting established mu
 
 ## Select the response
 
-- **Mode:** Default to text-and-tab. Use robust **coaching mode** only when requested or when critique evidence is supplied.
+- **Mode:** Default to text-and-tab. Use robust **coaching mode** for requested
+  critique, supplied evidence, or a narrow reported performance problem.
 - **Path:** Bluegrass three-finger is primary. Label **clawhammer** explicitly; its down-picking mechanics are separate from fingerpick/roll instruction.
 
 ## Default lesson
@@ -20,7 +21,12 @@ Give, in order: a musical objective; prerequisites; one plain-language explanati
 
 ## Coaching response
 
-Give: strongest success; one highest-leverage correction; supporting evidence and its limits; diagnostic; 5–10 minute drill; measurable retest; then no more than two secondary observations. Read `references/coaching-mode.md` before diagnosing media or timing.
+Read `references/coaching-mode.md` before diagnosing media or timing. Use its
+seven slots in that exact order: one evidence-supported success; one
+highest-leverage correction; evidence and limits; diagnostic; one 5–10 minute
+corrective drill; measurable retest; and zero to two explicitly labeled
+secondary observations. Do not substitute a full practice routine or a
+listening target for the corrective-drill or secondary-observation slots.
 
 ## Interaction
 

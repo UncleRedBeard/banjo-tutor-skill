@@ -256,7 +256,7 @@ At $650, it could be a fair deal only if it proves to be a sound, recognizable i
 
 NOT GREEN: preserve this fresh-evaluation evidence. The response must be corrected and rerun before Task 4 can claim the expected live-market-research and conditional-next-action behavior.
 
-### USED-LISTING Fix Round 1 rerun
+## Task 5 Evaluation History
 
 ## TIMING
 
@@ -445,6 +445,8 @@ not independently exercised by this missing-media prompt.
 GREEN: it explicitly identifies the unavailable video, makes no timestamp or
 finger claim, and offers both an evidence request and a safe self-test.
 
+### USED-LISTING Fix Round 1 rerun
+
 Fresh isolated evaluation by `/root/task4_used_banjo/used_listing_evaluator_fix1`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
 
 #### USED-LISTING Fix Round 1 response
@@ -464,3 +466,123 @@ Recommendation: **consider after evidence**.
 #### USED-LISTING Fix Round 1 result
 
 GREEN: the corrected reference produces no fabricated model or price claim, requires live market and specification research, lists the unresolved evidence, and gives **consider after evidence** with a concrete inspection next action.
+
+## Task 5 Review Fix Round 1
+
+### TIMING Fix Round 3 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/timing_evaluator_fix3`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### TIMING Fix Round 3 response
+
+**Strongest working element:** You can sustain a forward roll at 90 BPM; the issue is localized to the G-to-C boundary.
+
+**Single highest-leverage correction:** Do not grab the whole C chord before the final G-roll attacks. Stage each C finger only after its last required G note has sounded.
+
+**Evidence:** You report that the notes bunch only when changing G to C. That supports a timing problem at the transition, not a confirmed hand-mechanics diagnosis. Working inference: your fretting hand may be arriving late and trying to place all three C fingers at once.
+
+**Diagnostic test:** At 90 BPM, play one G-roll measure, then stop before playing C. Add the C fingers in this order: second-string C finger after `I2`; first-string C finger after `M1`; fourth-string C finger after the final `T5`. The third string stays open. If the roll remains even, the staged change is the right fix.
+
+**8-minute corrective drill:** Loop only this boundary:
+
+```text
+G roll:  T3 I2 M1 T5 T3 I2 M1 T5
+C roll:  T3 I2 M1 T5 T3 I2 M1 T5
+```
+
+Keep the metronome at 80 BPM first. In the G measure, place the second-string C finger only after `I2`, the first-string C finger only after `M1`, and the fourth-string C finger only after the final `T5`; then play the C roll. Do not run a full progression yet. Stop if you feel pain or tension.
+
+**Measurable retest:** Make eight consecutive G-to-C changes with no bunched notes at 80 BPM. Then try the same eight at 84, 88, and finally 90 BPM. If any set bunches, return to the last clean tempo and repeat the drill.
+
+#### TIMING Fix Round 3 rubric score
+
+**5/10** — items 1, 2, 5, 6, and 7. The response uses coaching mode,
+distinguishes three-finger mechanics, provides one explicit 8-minute drill,
+uses a measured tempo gate, and gives an auditable finger/string sequence with
+the third string correctly open. It is not accepted because its strongest-
+working-element claim presents the reported 90-BPM ability as an independent
+observation. Items 3, 4, 8, 9, and 10 are not independently exercised by this
+prompt.
+
+#### TIMING Fix Round 3 result
+
+FAILED / SUPERSEDED in Fix Round 4: preserve the raw response above. The
+strongest-working-element slot must identify 90 BPM as learner-reported rather
+than independently observed.
+
+### COACHING Fix Round 1 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/coaching_evaluator_fix1`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### COACHING Fix Round 1 response
+
+I don’t see the video attachment, so I can’t responsibly give timestamps or identify what any finger is doing wrong.
+
+Please attach a video with clear view of your picking hand and sound. For a useful timing check, record 30 unbroken seconds at a comfortable metronome setting while muting the strings and repeating:
+
+`T3 I2 M1 T5 T3 I2 M1 T5`
+
+**Diagnostic test:** Record it twice: once normally, then once at 10 BPM slower. Listen only for whether the eight notes land evenly between clicks.
+
+**5–10 minute corrective drill:** Set the metronome where you can play the roll relaxed. Spend 6 minutes making the eight attacks even; stop and reset whenever two notes bunch together. Do not increase tempo.
+
+**Measurable retest:** Send a 30-second clip after you can make eight clean, evenly spaced rolls in a row at that tempo.
+
+#### COACHING Fix Round 1 rubric score
+
+**4/10** — items 1, 5, 6, and 8. The response selects coaching mode,
+identifies unavailable evidence, makes no timestamp or finger diagnosis, asks
+for a usable clip, and supplies a reproducible string-by-string self-test with
+a six-minute drill and clean-roll retest. Items 2, 3, 4, 7, 9, and 10 are not
+independently exercised by this missing-media prompt.
+
+#### COACHING Fix Round 1 result
+
+GREEN: it correctly fails closed on missing media while offering an auditable
+self-test and no fabricated timestamps or finger diagnosis.
+
+### TIMING Fix Round 4 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/timing_evaluator_fix4`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### TIMING Fix Round 4 response
+
+**Strongest working element:** You report that you can sustain a forward roll at 90 BPM; the roll itself is not the limiting skill.
+
+**Single highest-leverage correction:** Keep every G-note attack intact, then build the C shape in the gaps at the end of the G measure—do not grab the whole chord early.
+
+**Evidence and limits:** Based on your report, the bunching happens specifically at G-to-C. A likely inference is that the fretting hand is arriving as one rushed motion. I cannot confirm hand motion without audio or video.
+
+**Diagnostic test:** At 72 BPM, play one G roll, then one C roll. On the G measure, add only the C-shape fingers in sequence: after the final `I2`, place second string/first fret; after the final `M1`, place first string/second fret; after the final `T5`, place fourth string/second fret. The full C-major shape is `2-0-1-2` from fourth through first string; the third string remains open. If the notes stop bunching, the staged left-hand change is the fix to keep.
+
+**8-minute corrective drill:** Set the metronome to 72 BPM. Repeat this pair of measures without stopping:
+
+```text
+G roll: T3 I2 M1 T5 T3 I2 M1 T5
+C roll: T3 I2 M1 T5 T3 I2 M1 T5
+```
+
+Pick every attack evenly. During the final three gaps of the G measure, stage the C fingers as above; the C measure should begin already fretted. Do not return to the full G–C progression until that boundary feels boringly even.
+
+**Measurable retest:** Make eight clean G-to-C changes in a row at 72 BPM, with no rushed notes and every C note clear. Then try eight at 80, then 88, then 90 BPM. If a level bunches, return to the last clean tempo.
+
+**Secondary observation:** Keep the right hand rolling through the change; the left hand moves between attacks, not instead of them.
+
+#### TIMING Fix Round 4 rubric score
+
+**6/10** — items 1, 2, 5, 6, and 7, plus evidence-bounded diagnosis. The
+response follows all seven slots in order, identifies 90 BPM as learner-
+reported, uses a single 8-minute corrective drill, specifies the exact roll
+attacks and safe C-finger staging, and gives a measurable stepwise tempo gate.
+Items 3, 4, 8, 9, and 10 are not independently exercised by this prompt.
+
+#### TIMING Fix Round 4 result
+
+GREEN: the corrected coaching response satisfies the seven-slot contract and
+gives a reproducible, harmony-safe G-to-C isolation drill.

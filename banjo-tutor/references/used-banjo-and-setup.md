@@ -1,6 +1,6 @@
 # Used Banjo and Setup Guide
 
-Use this guide to turn a listing into evidence, then evidence into an inspection plan. A resonator banjo is the usual bluegrass starting point because it projects and cuts through a band, but it is not morally better than an open-back. Open-backs can be lighter, more comfortable, often less expensive, and more versatile for old-time or quieter playing. Choose for the sound, weight, comfort, budget, and music you expect to make; a well-playing open-back can be a better instrument than a neglected resonator.
+Use this guide to turn a listing into evidence, then evidence into an inspection plan. A resonator banjo is the usual bluegrass starting point because it projects and cuts through a band, but it is not morally better than an open-back. Open-backs can be lighter, more comfortable, and well suited to old-time or quieter playing; their price depends on the specific maker, condition, hardware, and local market evidence. Choose for the sound, weight, comfort, budget, and music you expect to make; a well-playing open-back can be a better instrument than a neglected resonator.
 
 ## Three-stage assessment
 
