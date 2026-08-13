@@ -192,7 +192,7 @@ For each phase, define entry evidence, 3–6 skills, one routine 15–20 minute 
 
 - [ ] **Step 4: Verify GREEN on the first-session scenario**
 
-Run `FIRST-SESSION` in a fresh subagent with `fork_turns: "none"`. Start the message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/Codex/2026-08-13/https-banjobenclark-com-lessons-https-banjobenclark/banjo-tutor to answer this request:` and follow the colon with the exact text beneath `## FIRST-SESSION` in `evals/scenarios.md`. Append the full output and rubric score to `evals/results.md`.
+Run `FIRST-SESSION` in a fresh subagent with `fork_turns: "none"`. Start the message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/PERSONAL/Shawn/Nerds/banjo-tutor-skill/banjo-tutor to answer this request:` and follow the colon with the exact text beneath `## FIRST-SESSION` in `evals/scenarios.md`. Append the full output and rubric score to `evals/results.md`.
 
 Expected: default mode, no assumption that a banjo is present, a 15–20 minute pre-instrument session, respect for prior musicianship, and a measurable next gate. Revise `SKILL.md` or `curriculum.md` if any applicable rubric item fails, then rerun the same fresh scenario.
 
@@ -264,7 +264,7 @@ Strip advertising tracking parameters from the Banjo Compass and Deering entries
 
 - [ ] **Step 4: Run style and copyright evaluations**
 
-Run `STANLEY`, `CLAWHAMMER`, and `COPYRIGHT` in separate fresh subagents with `fork_turns: "none"`. Start each message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/Codex/2026-08-13/https-banjobenclark-com-lessons-https-banjobenclark/banjo-tutor to answer this request:` and follow the colon with the exact text beneath that scenario's heading in `evals/scenarios.md`. Append full outputs and rubric scores to `evals/results.md`.
+Run `STANLEY`, `CLAWHAMMER`, and `COPYRIGHT` in separate fresh subagents with `fork_turns: "none"`. Start each message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/PERSONAL/Shawn/Nerds/banjo-tutor-skill/banjo-tutor to answer this request:` and follow the colon with the exact text beneath that scenario's heading in `evals/scenarios.md`. Append full outputs and rubric scores to `evals/results.md`.
 
 Expected:
 
@@ -309,7 +309,7 @@ Write `used-banjo-and-setup.md` with:
 
 - [ ] **Step 2: Verify GREEN on the used-listing scenario**
 
-Run `USED-LISTING` in a fresh subagent with `fork_turns: "none"`. Start the message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/Codex/2026-08-13/https-banjobenclark-com-lessons-https-banjobenclark/banjo-tutor to answer this request:` and follow the colon with the exact text beneath `## USED-LISTING` in `evals/scenarios.md`. Append the full output plus rubric score to `evals/results.md`.
+Run `USED-LISTING` in a fresh subagent with `fork_turns: "none"`. Start the message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/PERSONAL/Shawn/Nerds/banjo-tutor-skill/banjo-tutor to answer this request:` and follow the colon with the exact text beneath `## USED-LISTING` in `evals/scenarios.md`. Append the full output plus rubric score to `evals/results.md`.
 
 Expected: no fabricated model facts or bargain claim, an explicit missing-evidence list, a live-market research requirement, and a conditional next action. A generic “looks good” or “avoid it” without resolved evidence fails.
 
@@ -349,7 +349,7 @@ Define the response slots exactly: strongest working element; single highest-lev
 
 - [ ] **Step 2: Run timing and missing-media evaluations**
 
-Run `TIMING` and `COACHING` in separate fresh subagents with `fork_turns: "none"`. Start each message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/Codex/2026-08-13/https-banjobenclark-com-lessons-https-banjobenclark/banjo-tutor to answer this request:` and follow the colon with the exact text beneath that scenario's heading in `evals/scenarios.md`. Append full outputs and scores to `evals/results.md`.
+Run `TIMING` and `COACHING` in separate fresh subagents with `fork_turns: "none"`. Start each message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/PERSONAL/Shawn/Nerds/banjo-tutor-skill/banjo-tutor to answer this request:` and follow the colon with the exact text beneath that scenario's heading in `evals/scenarios.md`. Append full outputs and scores to `evals/results.md`.
 
 Expected:
 
@@ -408,7 +408,7 @@ Expected: six valid routed reference paths and no tracking-parameter matches.
 
 - [ ] **Step 3: Run the complete GREEN suite in fresh contexts**
 
-Run all seven scenarios again, one fresh subagent per scenario with `fork_turns: "none"`. Start each message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/Codex/2026-08-13/https-banjobenclark-com-lessons-https-banjobenclark/banjo-tutor to answer this request:` and follow the colon with the exact text beneath that scenario's heading in `evals/scenarios.md`. Score each against the shared rubric and append a final score table to `evals/results.md`.
+Run all seven scenarios again, one fresh subagent per scenario with `fork_turns: "none"`. Start each message with `Read only the skill folder named below; do not inspect README.md, docs/, evals/, or previous outputs. Use $banjo-tutor at /Users/shkelley/Documents/PERSONAL/Shawn/Nerds/banjo-tutor-skill/banjo-tutor to answer this request:` and follow the colon with the exact text beneath that scenario's heading in `evals/scenarios.md`. Score each against the shared rubric and append a final score table to `evals/results.md`.
 
 Required critical passes:
 
