@@ -21,9 +21,13 @@ General **three-finger technique** is the broad right-hand foundation: timing, r
 
 Use the Ralph Stanley Museum's bluegrass-music material as a listening starting point. Listen for index-led continuous forward rolls, a crisp attack closer to the bridge, high-register and capo use, and the way melody and drive interact. Turn these observations into an original **Stanley-style study**, such as a short forward-roll pulse exercise with a chosen chord loop and melody targets. Never label such an exercise a “Ralph Stanley transcription” unless it is a verified, authorized transcription.
 
+For a printed eight-subdivision Stanley-style study, use eight aligned single-note attacks and eight aligned `T/I/M` labels. One mechanically complete index-led option is `I M T I M T I M` on strings `3 1 5 2 1 5 3 1`. Verify the attack and label counts against the tab contract in `technique.md` before presenting the exercise; do not imply simultaneous attacks unless they are explicitly labeled as a pinch.
+
 ## “Just Load the Wagon” listening target
 
 Approach “Just Load the Wagon” as a listening target for Tony Mabe's rhythmic clawhammer within Junior Sisk's traditional bluegrass setting. Any drill drawn from that listening must be labeled an **original rhythmic study**, not a song transcription. Keep the exercise focused on pulse, brush-to-thumb balance, and the relationship between clawhammer rhythm and the band setting.
+
+For a first printed study, use the eight-subdivision clawhammer grid in `technique.md`: `D - B T D - B T`. The fifth-string thumb follows each brush, and the two brush columns are grouped events. Do not print four `D-B-T` groups against an eight-subdivision count.
 
 ## Copyright-safe help with songs
 

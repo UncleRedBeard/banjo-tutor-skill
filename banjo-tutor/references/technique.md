@@ -20,12 +20,13 @@ own line. Label every exercise with tuning, capo, key, time, and tempo.
 
 ```text
 Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 72 bpm
-  1st D |--0-----------|
-  2nd B |------0-------|
-  3rd G |----------0---|
-  4th D |--------------|
-5th g   |------0-------|
-          T  I  M  T
+Count   |1 & 2 & 3 & 4 &|
+RH      |T I T M T I T M|
+  1st D |- - - 0 - - - 0|
+  2nd B |- 0 - - - 0 - -|
+  3rd G |0 - - - - - - -|
+  4th D |- - - - 0 - - -|
+5th g   |- - 0 - - - 0 -|
 ```
 
 `0` means an open string. `T/I/M` identify the right-hand thumb, index, and
@@ -34,15 +35,24 @@ uses them: `h` = hammer-on, `p` = pull-off, `/` = slide up, `\` = slide down,
 and `b` or `^` = choke/bend. State the intended pitch and release for a
 choke/bend rather than leaving its amount to guesswork.
 
+Make every tab mechanically auditable. Each subdivision occupies one vertical
+column, and each right-hand label aligns with exactly one attack in that
+column. For a single-note eight-subdivision measure, print exactly eight note
+attacks and eight labels. If a pinch or brush sounds multiple strings at once,
+align those notes in one column and label that column as one grouped event.
+Count the attack events and labels before presenting an exercise.
+
 ## Three-finger right hand
 
 Practice each roll as a steady pulse first, then listen for whether the intended
 accent lands on the beat without a pause or extra loud note. A roll supplies a
 motion pattern; it does not alone create a style.
 
-- **Alternating-thumb (square) roll:** alternate the thumb between bass and
-  fifth-string duties while index and middle supply the inside strings. Check
-  that the thumb does not rush when it moves to the fifth string.
+- **Alternating-thumb (square) roll:** use a starting pattern such as
+  `T I T M T I T M` on strings `3 2 5 1 4 2 5 1`. The thumb alternates a
+  third- or fourth-string note with the fifth string, the index picks the
+  second string, and the middle picks the first. Check that the thumb does not
+  rush when it moves to the fifth string.
 - **Forward roll:** move continuously from thumb toward index and middle. Check
   for a forward-moving pulse rather than a lurch at the end of the pattern.
 - **Backward roll:** reverse the direction through middle, index, and thumb.
@@ -69,6 +79,27 @@ downstroke, brush or rest, then fifth-string thumb, all within an even pulse.
 When that is relaxed, add drop thumb to reach an inside string without changing
 the hand's down-picking motion. Slides, hammer-ons, pull-offs, and other
 left-hand ornaments remain rhythmic events, not pauses between beats.
+
+Map a basic frailing measure to eight subdivisions as follows. `D` is one
+single-string downstroke, `B` is one grouped downward brush, `T` is the
+fifth-string thumb, and `-` is a held subdivision. The brush notes share one
+column and therefore count as one rhythmic event.
+
+```text
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+Count   |1 & 2 & 3 & 4 &|
+Motion  |D - B T D - B T|
+  1st D |0 - 0 - 0 - 0 -|
+  2nd B |- - 0 - - - 0 -|
+  3rd G |- - 0 - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - - 0 - - - 0|
+```
+
+This measure has eight subdivision columns and six attack events: two single
+downstrokes, two grouped brushes, and two fifth-string thumb notes. Do not turn
+each beat into a three-event `D-B-T` group; that would conflict with the stated
+eight-subdivision count.
 
 Do not mix up-picking or fingerpick instructions into a clawhammer exercise.
 Label clawhammer work separately, and keep its downstroke-and-thumb mechanics
