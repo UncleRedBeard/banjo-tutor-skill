@@ -2003,7 +2003,7 @@ that single probe from `/private/tmp`.
 Command, run from `/private/tmp` with redirected standard input:
 
 ```bash
-codex -a never exec --skip-git-repo-check "Use \\$banjo-tutor. I have played guitar casually for years and played piano, violin, cornet, and trumpet earlier in life, but I have never held a five-string banjo and do not own one yet. Give me today's banjo lesson." </dev/null
+codex -a never exec --skip-git-repo-check "Use \$banjo-tutor. I have played guitar casually for years and played piano, violin, cornet, and trumpet earlier in life, but I have never held a five-string banjo and do not own one yet. Give me today's banjo lesson." </dev/null
 ```
 
 Runtime evidence: OpenAI Codex `v0.147.0-alpha.6.5`; workdir `/private/tmp`;
@@ -2374,9 +2374,6 @@ Use institutional or official sources, appropriate reporting, and discography re
 | Bluegrass Today: “Load the Wagon” | <https://bluegrasstoday.com/load-the-wagon-junior-sisk/> | Junior Sisk and Tony Mabe listening context | News/editorial source; verify article availability and attribution before use. | Yes |
 | Bluegrass Discography record | <https://www.ibiblio.org/hillwilliam/BGdiscography/?albumid=28974&v=fullrecord> | Catalog and recording-context lookup | Discography record; verify catalog data and access live. | Yes |
 
-
-
-
 codex
 ## Today’s objective
 
@@ -2549,7 +2546,6 @@ Without looking, you should be able to:
 If one item fails, repeat only that section. Once all four pass, your first instrument-in-hand lesson will be fitting picks, tuning, posture, and producing sixteen relaxed open-string eighth notes.
 
 For your next lesson, which sound brought you toward banjo: bluegrass three-finger, old-time clawhammer, or are you still deciding?
-
 ````
 
 Standalone final response:
