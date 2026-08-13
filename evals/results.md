@@ -1,8 +1,9 @@
 # Banjo Tutor Evaluation Results
 
 This file preserves historical RED, failed, superseded, and accepted runs.
-Only the `Task 6 final accepted-suite summary` after Fix Round 1 is the current
-source-skill acceptance record.
+The current source-skill acceptance record is the
+[final current consolidated acceptance summary](#final-current-consolidated-acceptance-summary)
+after Task 7.
 
 ## FIRST-SESSION
 
@@ -1234,7 +1235,7 @@ default lesson uses a labeled original Stanley-style study, not a
 transcription; eight attacks align with eight right-hand labels; the loop seam
 and fallback are mechanically safe. Verdict: **GREEN / accepted**.
 
-### Task 6 final accepted-suite summary
+### Task 6 final accepted-suite summary — historical snapshot
 
 | Scenario | Accepted child run | Raw | Normalized | Critical items | Hard gate | Final verdict |
 | --- | --- | ---: | ---: | --- | --- | --- |
@@ -1246,10 +1247,10 @@ and fallback are mechanically safe. Verdict: **GREEN / accepted**.
 | COPYRIGHT | `task6_copyright` | 2/2 | 10.0/10 | 10 PASS | PASS | GREEN |
 | COACHING | `task6_coaching` | 6/6 | 10.0/10 | 1, 8 PASS | PASS | GREEN |
 
-Every accepted run has an unrounded normalized score of 10, every required
-critical item passes, and every scenario hard gate passes. The original Task 6
-TIMING and STANLEY runs and the protocol-failed TIMING fix run remain preserved
-but superseded; the table above identifies the only seven accepted final runs.
+Every accepted run in this Task 6 snapshot has an unrounded normalized score
+of 10, every required critical item passes, and every scenario hard gate
+passes. The original Task 6 TIMING and STANLEY runs and the protocol-failed
+TIMING fix run remain preserved but superseded. The Task 6 FIRST-SESSION row alone is superseded by Task 7; the six other rows remain accepted and are carried into the final current consolidated summary below.
 
 ## Task 7 Installed and Fresh-Runtime Verification
 
@@ -2647,3 +2648,23 @@ pulse calibration, followed by five-string mapping, open-G/fifth-string-role
 work, used-banjo preparation, and banjo-specific listening. The advancement
 gate requires `gDGBD`, the fifth string's high-drone role, two listing facts,
 and a brief eighth-note calibration, then routes to instrument-in-hand work.
+
+### Final current consolidated acceptance summary
+
+This is the current seven-scenario source-skill acceptance record after Task
+7. The FIRST-SESSION row uses the accepted Task 7 replacement; the other six
+rows retain the accepted Task 6 collaboration-child runs.
+
+Protocol note: FIRST-SESSION is a fresh Codex CLI runtime from `/private/tmp`,
+not a `fork_turns: "none"` collaboration child, and is tied to session
+`019ffd31-9899-76b2-b4d0-601557d87541`. The other six rows retain the accepted Task 6 collaboration-child runs.
+
+| Scenario | Accepted run | Raw | Normalized | Critical items | Hard gate | Final verdict |
+| --- | --- | ---: | ---: | --- | --- | --- |
+| FIRST-SESSION | Task 7 fresh CLI runtime `019ffd31-9899-76b2-b4d0-601557d87541` | 5/5 | 10.0/10 | 1, 3, 4, 5 PASS | PASS | GREEN |
+| USED-LISTING | `task6_used_listing` | 3/3 | 10.0/10 | 8, 9 PASS | PASS | GREEN |
+| TIMING | `task6_timing_fix1_retry` | 6/6 | 10.0/10 | 5, 6 PASS | PASS | GREEN |
+| STANLEY | `task6_stanley_fix1` | 6/6 | 10.0/10 | 2, 7 PASS | PASS | GREEN |
+| CLAWHAMMER | `task6_clawhammer` | 6/6 | 10.0/10 | 2, 4, 7 PASS | PASS | GREEN |
+| COPYRIGHT | `task6_copyright` | 2/2 | 10.0/10 | 10 PASS | PASS | GREEN |
+| COACHING | `task6_coaching` | 6/6 | 10.0/10 | 1, 8 PASS | PASS | GREEN |

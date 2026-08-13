@@ -1,6 +1,6 @@
 # Banjo tutor behavioral baseline (RED)
 
-Runtime date: 2026-08-13 (America/Chicago)  
+Runtime date: 2026-08-13 (America/Chicago)
 Model/runtime label: fresh isolated `gpt-5.6-terra` subagents; no runtime skill files were present.
 
 Scores use the shared 10-point rubric in `evals/scenarios.md`. A rubric item is zero when it is not demonstrated by the response; this intentionally makes the baseline a strict behavioral contract rather than treating missing behavior as implicitly satisfied.
