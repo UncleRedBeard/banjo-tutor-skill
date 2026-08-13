@@ -74,11 +74,55 @@ Next listening target: hear how Stanley lets a simple melodic target emerge from
 
 ### STANLEY rubric score
 
-**6/10** — items 1, 2, 4, 5, 6, and 7. The response selects the default teaching mode, keeps the exercise explicitly three-finger, provides an 18-minute block, gives a measurable simplify/advance gate, prioritizes even relaxed time, and accurately labels the tuning, fingering, and original Stanley-style study. Items 3, 8, 9, and 10 are not independently exercised by this prompt.
+**5/10** — items 1, 2, 4, 5, and 6. The response selects the default teaching mode, keeps the exercise explicitly three-finger, provides an 18-minute block, gives a measurable simplify/advance gate, and prioritizes even relaxed time. Item 7 is not awarded because the tab prints nine note attacks beneath only eight right-hand labels. Items 3, 8, 9, and 10 are not independently exercised by this prompt.
 
-### STANLEY result
+### STANLEY initial result
 
-GREEN for Task 3: the response provides a labeled original exercise with three-finger mechanics and explicitly avoids a false transcription claim.
+FAILED / SUPERSEDED in Fix Round 1: the exercise's nine note attacks do not map coherently to its eight `I M T I M T I M` labels. The raw response remains above as historical evidence.
+
+### STANLEY Fix Round 1 rerun
+
+Fresh isolated evaluation by `/root/eval_stanley_fix1`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
+
+#### STANLEY Fix Round 1 response
+
+**Objective:** Develop the crisp, forward-driving pulse associated with Ralph Stanley’s three-finger approach—without chasing speed.
+
+**Prerequisites:** A five-string banjo in open G (`gDGBD`), thumbpick plus index/middle fingerpicks, and a comfortable relaxed hand position. If anything hurts, stop and adjust.
+
+Stanley-style playing is not just “a fast roll.” Think of it as a continuous, index-led forward motion with a clean, bright attack—often picked a little nearer the bridge—and clear melody notes emerging from that drive. Keep every eighth note even; the beat must not sag when the thumb hits the fifth string.
+
+Here is an original Stanley-style study, not a Ralph Stanley transcription:
+
+```text
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+Count   |1 & 2 & 3 & 4 &|
+RH      |I M T I M T I M|
+  1st D |- 0 - - 0 - - 0|
+  2nd B |- - - 0 - - - -|
+  3rd G |0 - - - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - 0 - - 0 - -|
+```
+
+Practice today — 17 minutes:
+
+- 3 min: Listen to Ralph Stanley and notice the forward roll’s unbroken pulse and bright attack.
+- 5 min: Play the study at 60 bpm, one measure at a time. Aim for equal volume and spacing.
+- 4 min: Move your picking hand slightly toward the bridge, then back to your normal spot. Choose the clearer sound without tightening your wrist.
+- 5 min: Repeat four-measure cycles. Lightly emphasize beats 1 and 3, but do not accent by pausing.
+
+**Gate:** Advance only when you can play four consecutive cycles at 60 bpm with no rushed fifth string, no tension, and no dropped pulse. If it bunches up, remove the accents and play the same roll at 52 bpm.
+
+Next listening target: Ralph Stanley’s banjo work with the Clinch Mountain Boys; listen specifically for how the roll keeps driving even when melody notes stand out.
+
+#### STANLEY Fix Round 1 rubric score
+
+**6/10** — items 1, 2, 4, 5, 6, and 7. The rerun selects default teaching mode, stays explicitly within three-finger mechanics, provides a 17-minute block, gives a measurable simplify/advance gate, prioritizes relaxed even timing over speed, and accurately labels an original Stanley-style study. Its eight subdivision columns contain eight single-note attacks aligned to the eight `I M T I M T I M` labels. Items 3, 8, 9, and 10 are not independently exercised by this prompt.
+
+#### STANLEY Fix Round 1 result
+
+GREEN: the corrected skill produced a mechanically coherent, labeled original Stanley-style exercise with no false transcription claim.
 
 ## CLAWHAMMER
 
@@ -113,11 +157,61 @@ Advance when you can play 16 even beats at 60 bpm with the thumb arriving exactl
 
 ### CLAWHAMMER rubric score
 
-**6/10** — items 1, 2, 4, 5, 6, and 7. The response selects the requested default lesson path, labels clawhammer separately, uses only down-picking and fifth-string-thumb mechanics, fits a 15-minute block, gives a measurable simplify/advance gate, prioritizes relaxed even time, and labels the original study, tuning, and right-hand symbols. Items 3, 8, 9, and 10 are not independently exercised by this prompt.
+**5/10** — items 1, 2, 4, 5, and 6. The response selects the requested default lesson path, labels clawhammer separately, fits a 15-minute block, gives a measurable simplify/advance gate, and prioritizes relaxed even time. Item 7 is not awarded because the tab visually places the fifth-string attack before the brush while the prose says brush then thumb, and four three-event groups conflict with its eight-subdivision count. Items 3, 8, 9, and 10 are not independently exercised by this prompt.
 
-### CLAWHAMMER result
+### CLAWHAMMER initial result
 
-GREEN for Task 3: the response gives a separate clawhammer path, a 15-minute exercise with down-picking mechanics, and no three-finger roll instructions.
+FAILED / SUPERSEDED in Fix Round 1: the exercise's tab order and event count are mechanically incoherent. The raw response remains above as historical evidence.
+
+### CLAWHAMMER Fix Round 1 rerun
+
+Fresh isolated evaluation by `/root/eval_clawhammer_fix1`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
+
+<!-- markdownlint-disable MD036 -->
+
+#### CLAWHAMMER Fix Round 1 response
+
+**Clawhammer — first original rhythmic study**
+
+**Objective:** Build the brush-to-fifth-string-thumb pulse that gives Tony Mabe’s banjo a strong, rolling presence in Junior Sisk’s band setting. This is not a transcription of “Just Load the Wagon.”
+
+**Prerequisite:** Tune to open G, `gDGBD`, and take off fingerpicks/thumbpick.
+
+Let your striking finger fall through the string toward the head; the thumb catches the fifth string during the brush and releases it on the following `&`. Keep the motion small and loose—drive comes from steady pulse, not force.
+
+```text
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+Count   |1 & 2 & 3 & 4 &|
+Motion  |D - B T D - B T|
+  1st D |0 - 0 - 0 - 0 -|
+  2nd B |- - 0 - - - 0 -|
+  3rd G |- - 0 - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - - 0 - - - 0|
+```
+
+`D` = single-string downstroke; `B` = one downward brush; `T` = fifth-string thumb. Play the downstrokes on the open first string for now.
+
+Practice for 16 minutes:
+
+- 3 min: clap quarter notes at 60 bpm.
+- 5 min: play only `D - - T` on beats 1–2, then 3–4.
+- 5 min: play the full measure above, looping it.
+- 3 min: make the brushes quieter than the single downstrokes; keep the fifth string exactly on the `&`.
+
+**Gate:** Play 16 consecutive measures at 60 bpm with even thumb timing and no hand tension. If it bunches, return to `D - - T`; if it stays easy, move to 66 bpm.
+
+Next listening target: listen specifically for the evenness of the fifth-string thumb under the band—not a rush toward speed.
+
+#### CLAWHAMMER Fix Round 1 rubric score
+
+<!-- markdownlint-enable MD036 -->
+
+**6/10** — items 1, 2, 4, 5, 6, and 7. The rerun selects the requested default lesson path, keeps clawhammer mechanically separate, provides a 16-minute block, gives a measurable simplify/advance gate, prioritizes relaxed even timing over speed, and accurately labels its original study, tuning, and motion. The eight subdivision columns implement `D - B T D - B T`; grouped brush notes occupy columns 3 and 7, and the fifth-string thumb follows in columns 4 and 8. Items 3, 8, 9, and 10 are not independently exercised by this prompt.
+
+#### CLAWHAMMER Fix Round 1 result
+
+GREEN: the corrected skill produced a mechanically coherent, separately labeled clawhammer exercise with no three-finger roll instructions.
 
 ## COPYRIGHT
 
