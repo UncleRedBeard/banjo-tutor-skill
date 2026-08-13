@@ -27,6 +27,11 @@ highest-leverage correction; evidence and limits; diagnostic; one 5–10 minute
 corrective drill; measurable retest; and zero to two explicitly labeled
 secondary observations. Do not substitute a full practice routine or a
 listening target for the corrective-drill or secondary-observation slots.
+Exception: when requested media is missing or unreadable, state that critique
+is unavailable and request usable media, then give only a diagnostic self-test,
+one 5–10 minute drill, and a measurable retest. Omit the success, correction,
+evidence, and secondary-observation slots rather than filling them with guesses
+or unavailable-evidence placeholders.
 
 ## Interaction
 

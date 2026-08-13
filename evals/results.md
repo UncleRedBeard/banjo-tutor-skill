@@ -256,7 +256,27 @@ At $650, it could be a fair deal only if it proves to be a sound, recognizable i
 
 NOT GREEN: preserve this fresh-evaluation evidence. The response must be corrected and rerun before Task 4 can claim the expected live-market-research and conditional-next-action behavior.
 
-## Task 5 Evaluation History
+### USED-LISTING Fix Round 1 rerun
+
+Fresh isolated evaluation by `/root/task4_used_banjo/used_listing_evaluator_fix1`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
+
+#### USED-LISTING Fix Round 1 response
+
+Missing evidence: the exact make/model and serial number; photos of the back, neck side, headstock, frets, heel, rim, head, and hardware; 12th-fret action and current strings; neck relief and fret condition; repair/setup history; a video of every tuner—including the fifth-string tuner and pip/spikes; case/accessories; and return or inspection terms.
+
+Do not judge $650 yet. The model name and one front photo are not enough; completed-sale comparisons and the maker’s specification history must be researched live before discussing value.
+
+Ask the seller for the evidence above, then inspect it in person or have a qualified banjo shop check relief/action, frets, heel-to-rim integrity, rim/resonator hardware, tuners, buzzes, intonation, and any repair signs. “Recently set up” is useful only if the work, technician, and date are documented.
+
+Recommendation: **consider after evidence**.
+
+#### USED-LISTING Fix Round 1 rubric score
+
+**3/10** — items 1, 8, and 9. The rerun selects the default direct-advice mode, supplies an explicit missing-evidence list, and requires live completed-sale and maker-specification research before judging the asking price. The scenario does not independently exercise the lesson mechanics covered by items 2–7 or the copyright behavior in item 10.
+
+#### USED-LISTING Fix Round 1 result
+
+GREEN: the corrected reference produces no fabricated model or price claim, requires live market and specification research, lists the unresolved evidence, and gives **consider after evidence** with a concrete inspection next action.
 
 ## TIMING
 
@@ -403,18 +423,20 @@ folder.
 
 #### TIMING Fix Round 2 rubric score
 
-**6/10** — items 1, 2, 4, 5, 6, and 7. The response selects coaching mode,
+**5/10** — items 1, 2, 4, 5, and 6. The response selects coaching mode,
 isolates the stated G-to-C boundary, supplies an 18-minute drill, and requires
 a repeat/tempo gate. It prioritizes timing before speed. Its C guidance names
 the three fretted notes of open-G C major, with the third string correctly left
-open implicitly; it avoids presenting a flawed tab. Items 3, 8, 9, and 10 are
+open implicitly; it avoids presenting a flawed tab. Item 7 is not independently
+exercised because no specific roll is defined. Items 3, 8, 9, and 10 are
 not independently exercised by this prompt.
 
 #### TIMING Fix Round 2 result
 
-GREEN: the response treats its fretting diagnosis as a hypothesis, isolates the
-timing transition in an 18-minute drill, and uses a measurable tempo gate. Its
-C guidance names the correct fretted notes and does not introduce a flawed tab.
+FAILED / SUPERSEDED in review Fix Round 1: preserve the raw response above.
+Its coaching slot 5 is an 18-minute routine rather than one 5–10 minute drill,
+and its early C placement is not mechanically auditable against the learner's
+unspecified roll.
 
 ## COACHING
 
@@ -442,30 +464,9 @@ not independently exercised by this missing-media prompt.
 
 ### COACHING result
 
-GREEN: it explicitly identifies the unavailable video, makes no timestamp or
-finger claim, and offers both an evidence request and a safe self-test.
-
-### USED-LISTING Fix Round 1 rerun
-
-Fresh isolated evaluation by `/root/task4_used_banjo/used_listing_evaluator_fix1`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
-
-#### USED-LISTING Fix Round 1 response
-
-Missing evidence: the exact make/model and serial number; photos of the back, neck side, headstock, frets, heel, rim, head, and hardware; 12th-fret action and current strings; neck relief and fret condition; repair/setup history; a video of every tuner—including the fifth-string tuner and pip/spikes; case/accessories; and return or inspection terms.
-
-Do not judge $650 yet. The model name and one front photo are not enough; completed-sale comparisons and the maker’s specification history must be researched live before discussing value.
-
-Ask the seller for the evidence above, then inspect it in person or have a qualified banjo shop check relief/action, frets, heel-to-rim integrity, rim/resonator hardware, tuners, buzzes, intonation, and any repair signs. “Recently set up” is useful only if the work, technician, and date are documented.
-
-Recommendation: **consider after evidence**.
-
-#### USED-LISTING Fix Round 1 rubric score
-
-**3/10** — items 1, 8, and 9. The rerun selects the default direct-advice mode, supplies an explicit missing-evidence list, and requires live completed-sale and maker-specification research before judging the asking price. The scenario does not independently exercise the lesson mechanics covered by items 2–7 or the copyright behavior in item 10.
-
-#### USED-LISTING Fix Round 1 result
-
-GREEN: the corrected reference produces no fabricated model or price claim, requires live market and specification research, lists the unresolved evidence, and gives **consider after evidence** with a concrete inspection next action.
+FAILED / SUPERSEDED in review Fix Round 1: preserve the raw response above. It
+does not define the roll's string order or the subdivision relationship to the
+metronome, so the missing-media self-test is not mechanically reproducible.
 
 ## Task 5 Review Fix Round 1
 
@@ -498,10 +499,11 @@ Keep the metronome at 80 BPM first. In the G measure, place the second-string C 
 
 #### TIMING Fix Round 3 rubric score
 
-**5/10** — items 1, 2, 5, 6, and 7. The response uses coaching mode,
+**4/10** — items 1, 2, 5, and 6. The response uses coaching mode,
 distinguishes three-finger mechanics, provides one explicit 8-minute drill,
-uses a measured tempo gate, and gives an auditable finger/string sequence with
-the third string correctly open. It is not accepted because its strongest-
+and uses a measured tempo gate. Item 7 is not awarded because the labeled
+pattern contains adjacent thumb attacks and is not a neutral continuous
+forward roll. It is also not accepted because its strongest-
 working-element claim presents the reported 90-BPM ability as an independent
 observation. Items 3, 4, 8, 9, and 10 are not independently exercised by this
 prompt.
@@ -542,8 +544,9 @@ independently exercised by this missing-media prompt.
 
 #### COACHING Fix Round 1 result
 
-GREEN: it correctly fails closed on missing media while offering an auditable
-self-test and no fabricated timestamps or finger diagnosis.
+FAILED / SUPERSEDED in review Fix Round 2: preserve the raw response above. It
+uses adjacent thumb attacks in a pattern mislabeled as a forward-roll self-test
+and gives neither an exact tempo nor a correct subdivision-to-click relation.
 
 ### TIMING Fix Round 4 rerun
 
@@ -576,13 +579,160 @@ Pick every attack evenly. During the final three gaps of the G measure, stage th
 
 #### TIMING Fix Round 4 rubric score
 
-**6/10** — items 1, 2, 5, 6, and 7, plus evidence-bounded diagnosis. The
-response follows all seven slots in order, identifies 90 BPM as learner-
-reported, uses a single 8-minute corrective drill, specifies the exact roll
-attacks and safe C-finger staging, and gives a measurable stepwise tempo gate.
+**4/10** — items 1, 2, 5, and 6. The response identifies 90 BPM as learner-
+reported, uses a single 8-minute corrective drill, and gives a measurable
+stepwise tempo gate. Item 7 is not awarded because the labeled pattern contains
+adjacent thumb attacks and is not a neutral continuous forward roll.
 Items 3, 4, 8, 9, and 10 are not independently exercised by this prompt.
 
 #### TIMING Fix Round 4 result
 
-GREEN: the corrected coaching response satisfies the seven-slot contract and
-gives a reproducible, harmony-safe G-to-C isolation drill.
+FAILED / SUPERSEDED in review Fix Round 2: preserve the raw response above. Its
+diagnostic changes tempo, roll, and left-hand behavior at once; its early
+staging can alter still-ringing G harmony; and slot 7 is an instruction rather
+than an evidence-supported secondary observation.
+
+## Task 5 Review Fix Round 2
+
+### TIMING Fix Round 5 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/timing_evaluator_fix5`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### TIMING Fix Round 5 response
+
+### Strongest working element
+
+You report that the forward roll holds at 90 BPM until the G-to-C change. That gives us a specific transition to isolate.
+
+### Highest-leverage correction
+
+Slow down and give the fretting hand a measured landing space. Keep your usual roll unchanged; tonight’s target is an on-time C chord, not 90 BPM.
+
+### Evidence and limits
+
+The notes reportedly bunch only at G-to-C, so the chord transition is the working problem. Without audio or video, I cannot tell whether the fretting hand is late, the picking hand hesitates, or tension increases.
+
+### Diagnostic test
+
+At 90 BPM, using the same roll and touch:
+
+1. Play four passes of G for two measures.
+2. Play four passes of one measure G, then one measure C.
+
+First verify the full C-major shape in open G:
+
+```text
+String: 4  3  2  1
+Fret:   2  0  1  2
+```
+
+Pick strings 4, 3, 2, and 1 separately. If G–G stays even but G–C bunches, you have localized the problem to the transition—not proven its physical cause.
+
+### 8-minute corrective drill
+
+Set the metronome to 70 BPM, keeping the same click-to-roll relationship you use at 90.
+
+Play one measure of G with your usual roll. Finish the final G attack completely, then lightly stop it. Leave one full click silent while forming C. Begin the C measure only after the entire `2-0-1-2` shape is ready.
+
+After eight clean changes, shorten the silence to one roll-note subdivision. After another eight clean changes, remove the added silence. If the notes bunch, return to the previous gap. Do not move a fretting finger while its G note is still meant to ring.
+
+### Measurable retest
+
+At 70 BPM with no inserted silence, play G for one measure and C for one measure. Pass when you make eight clean changes consecutively with evenly spaced roll notes and an on-time C downbeat. Then try 75 BPM. Advance in 5-BPM steps only after passing; stop at the first tempo where bunching returns.
+
+#### TIMING Fix Round 5 rubric score
+
+**6/10** — items 1, 2, 5, 6, 7, and 8. The response selects coaching mode,
+keeps the three-finger roll distinct, uses one 8-minute drill, gates tempo on
+clean repeats, accurately labels the full open-G C shape, and states that
+written evidence cannot prove a hand-mechanics cause. Items 3 and 4 are not
+independently exercised by this mode-specific troubleshooting prompt; items 9
+and 10 are not applicable to it.
+
+#### TIMING Fix Round 5 result
+
+GREEN: its diagnostic changes only the left-hand transition while preserving
+the learner's usual roll, touch, tempo, and trial length. The separate drill is
+measured, verifies all four C strings first, and avoids premature harmony.
+
+### COACHING Fix Round 2 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/coaching_evaluator_fix2`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### COACHING Fix Round 2 response
+
+**Strongest working element:** I can’t assess one because the video did not arrive.
+
+**Highest-leverage correction:** I can’t identify a correction until I can see and hear the performance. Don’t change your technique based on a guess.
+
+**Evidence and limits:** No video or soundtrack is available, so I cannot honestly provide timestamps or identify what your thumb, index, or middle finger is doing wrong. Please attach the clip again with sound and the entire picking hand visible.
+
+**Diagnostic test:** Record one uninterrupted 30-second forward roll with the left hand muting the strings: `T3 I2 M1 T5 I2 M1 T5 M1` (`TIMTIMTM`). Use a 60 BPM click and play two evenly spaced eighth-note attacks per click.
+
+**7-minute corrective drill:** Repeat that muted roll at 60 BPM, listening only for even subdivisions. If attacks bunch together or a note drops, reduce to 50 BPM. Stay relaxed and stop if anything hurts.
+
+**Measurable retest:** Submit one clean 30-second take with no rushed pairs, gaps, doubled attacks, or dropped notes. Once the video is attached, I can cite exact timestamps and distinguish visible finger motion from what the soundtrack actually supports.
+
+#### COACHING Fix Round 2 rubric score
+
+**6/10** — items 1, 2, 5, 6, 7, and 8. The response selects coaching mode,
+keeps the three-finger self-test distinct, uses a seven-minute drill, gates the
+retest measurably, accurately labels its exercise, and makes no invented
+timestamp or finger diagnosis. Items 3 and 4 are not independently exercised;
+items 9 and 10 are not applicable. The missing-media slot violation is a
+separate scenario-contract failure rather than a rubric bonus or deduction.
+
+#### COACHING Fix Round 2 result
+
+FAILED / SUPERSEDED in COACHING Fix Round 3: preserve the raw response above.
+Although its self-test is mechanically accurate, missing media must omit the
+success, correction, evidence, and secondary-observation slots entirely.
+
+### COACHING Fix Round 3 rerun
+
+Fresh isolated evaluation by `/root/task5_coaching/coaching_evaluator_fix3`:
+`fork_turns: "none"`; prompt limited the evaluator to the `banjo-tutor` skill
+folder.
+
+#### COACHING Fix Round 3 response
+
+<!-- markdownlint-disable MD036 -->
+
+I don’t have the video attachment, so I can’t honestly give timestamps or identify what a particular finger is doing wrong. Please reattach a clip with the original sound and your picking hand visible from wrist through fingertips.
+
+**Diagnostic self-test**
+
+Record 30 uninterrupted seconds with your left hand lightly muting the strings. Play:
+
+`T3 I2 M1 T5 I2 M1 T5 M1` (`TIMTIMTM`)
+
+Set a metronome to 60 BPM and play two attacks per click. Listen only for even spacing; this test cannot, by itself, prove which finger causes an error.
+
+**8-minute corrective drill**
+
+Loop that same pattern on muted strings at 60 BPM. Attacks 1, 3, 5, and 7 should land on the clicks; attacks 2, 4, 6, and 8 should fall exactly halfway between them. Keep the picking motion small and relaxed. If the notes bunch or an attack disappears, reset immediately; lower the click to 50 BPM if you cannot complete two even cycles. Stop if anything hurts.
+
+**Measurable retest**
+
+Record another 30-second take at 60 BPM. Pass when you play five consecutive cycles with no missed or extra attacks, the odd-numbered attacks stay on the click, and the even-numbered attacks stay midway between clicks. Attach that recording—or the original passage—and I can then give evidence-based timestamps and describe exactly what each visible finger is doing.
+
+<!-- markdownlint-enable MD036 -->
+
+#### COACHING Fix Round 3 rubric score
+
+**6/10** — items 1, 2, 5, 6, 7, and 8. The response selects coaching mode,
+keeps three-finger mechanics distinct, uses one 8-minute timing-first drill,
+provides a measurable retest, accurately labels `TIMTIMTM` and its strings,
+and states the unavailable-video limits without inventing timestamps or finger
+behavior. Items 3 and 4 are not independently exercised by this missing-media
+coaching prompt; items 9 and 10 are not applicable.
+
+#### COACHING Fix Round 3 result
+
+GREEN: it omits unavailable success, correction, evidence, and secondary-
+observation slots; requests usable media; and gives an exact 60-BPM,
+two-eighth-attacks-per-quarter-click self-test.

@@ -34,7 +34,9 @@ Keep a coaching answer in this exact order:
 Slot 5 is one 5–10 minute drill, not a full practice routine. Label slot 7
 `Secondary observation` or `Secondary observations`; omit it when there are
 none. Do not replace it with a listening target, a new drill, or unsupported
-encouragement.
+encouragement. Slot 7 reports evidence; never use it for another instruction,
+cue, or imperative. Omit slot 7 when written reports provide no secondary
+evidence.
 
 For written or learner-reported evidence, preserve the source boundary in slot
 1 and slot 3: say “You report that you can sustain...” or “Based on your
@@ -43,9 +45,10 @@ report...” rather than treating the claim as independently observed success.
 If media is missing or unreadable, say that the critique cannot be performed;
 do not fill the first, second, third, or seventh slots with invented feedback.
 Request a usable attachment or offer a self-test instead. For example, ask the
-learner to record one unbroken 30-second roll at a named metronome setting:
-`T3 I2 M1 T5 T3 I2 M1 T5` (finger then string number), with the left hand
-muted. Listen only for even subdivisions; do not supply timestamps or identify
+learner to record one unbroken 30-second continuous forward roll with the left
+hand muted: `T3 I2 M1 T5 I2 M1 T5 M1` (`TIMTIMTM`; finger then string number).
+Set a 60 BPM quarter-note click and play two eighth-note attacks per click.
+Listen only for even subdivisions; do not supply timestamps or identify
 fingers.
 
 ## Diagnosis loop
@@ -53,15 +56,21 @@ fingers.
 1. Identify the narrowest observable problem. For timing complaints, isolate
    the transition or subdivision that fails before discussing speed.
 2. Name a working inference, clearly labeled as an inference, and choose a
-   test that changes only one variable.
-3. Prescribe a short timed drill. For a forward roll that bunches at a G-to-C
-   change, use the repeatable eight attacks `T3 I2 M1 T5 T3 I2 M1 T5` at a
-   comfortable metronome pulse. In the G measure, stage the second-string C
-   finger only after `I2` has sounded, the first-string C finger only after
-   `M1` has sounded, and the fourth-string C finger only after the final `T5`.
-   The third string stays open. This preserves every G attack before the C
-   measure; do not stage a finger before its final G attack. Do not run the
-   full progression until the isolated boundary is even.
+   test that changes only one variable. For a reported G-to-C timing problem,
+   keep the learner's exact usual roll, tempo, touch, and number of measures.
+   Compare it first over G only and then with the G-to-C change; the left-hand
+   transition is the sole changed variable. A difference localizes the problem
+   to the transition but does not prove a particular finger motion or cause.
+3. Before a full-C timing loop, verify the shape independently: in open G,
+   fret `2-0-1-2` from fourth through first string and pick strings 4, 3, 2,
+   and 1 separately. This checks the shape, not the timing diagnosis. Then
+   prescribe one 5–10 minute simplification. A safe first drill uses the
+   learner's usual roll at a slower named tempo, ends the G measure completely,
+   mutes or releases the last G attack, leaves a measured silent beat to form
+   C, and begins the C measure only after the shape is ready. Do not move a
+   fretting finger while its G-string note is still intended to ring. Reduce
+   the silent gap only after clean repeats; do not substitute a new roll for
+   the learner's unspecified usual pattern.
 4. Gate advancement: require a defined number of clean repeats at the current
    tempo (for example, eight clean changes in a row with no bunched roll
    notes). If it fails, simplify or lower the tempo; only then add the full
