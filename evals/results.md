@@ -1951,7 +1951,703 @@ Listen again to “Foggy Mountain Breakdown,” focusing only on the difference 
 
 Exit status: `0`.
 
-Result: **PASS**. The response requires no instrument or picks, respects prior
-musicianship without assuming banjo technique, provides one continuous
-18-minute lesson (`4 + 5 + 6 + 3`), and ends with measurable advance, repeat,
-and simplify conditions.
+Result: **FAILED / SUPERSEDED in Task 7 fix round 1**. The response requires no
+instrument or picks, provides one continuous 18-minute lesson (`4 + 5 + 6 +
+3`), and ends with measurable advance, repeat, and simplify conditions.
+However, it spends 9 of 18 minutes teaching and drilling quarter-note pulse and
+eighth-note `&` placement despite explicit evidence of established guitar,
+piano, violin, cornet, and trumpet experience. That violates the experienced-
+musician calibration constraint. The complete raw stream above remains
+verbatim historical evidence; a fresh rerun is required after the skill fix.
+
+### Task 7 fix round 1 — experienced-musician adaptation
+
+Review finding: the first fresh `FIRST-SESSION` probe retaught elementary
+musicianship without evidence of a gap.
+
+Deterministic RED/GREEN command:
+
+```bash
+python3 -B .superpowers/sdd/2026-08-13-banjo-tutor-implementation/task-7-experienced-musician-audit.py
+```
+
+RED before the source change: exit `1`. The assertion reported every missing
+experienced-musician adaptation marker: an 18-minute experienced route; a
+2-minute pulse calibration; five-string map, open-G/fifth-string listening,
+used-banjo/setup preparation, and banjo-specific listening blocks; an
+evidence-triggered pulse-remediation fallback; a banjo-specific gate; and a
+distinct 18-minute true-beginner route and gate.
+
+GREEN after the minimal curriculum change:
+
+```text
+experienced-musician Phase 1 contract: PASS
+```
+
+Exit status: `0`.
+
+The fixed Phase 1 contract has an 18-minute established-musician route with at
+most two minutes of pulse calibration. When that calibration is steady, the
+lesson treats beat and subdivision as known and moves to five-string mapping,
+open-G and fifth-string listening, used-banjo/setup preparation, and banjo-
+specific listening notes. Only observable trouble in the calibration activates
+the separate pulse-remediation route. A distinct 18-minute new-musician route
+retains explicit beat and subdivision teaching.
+
+Fresh-runtime rerun status: **COMPLETE**. Shawn explicitly approved one
+replacement transmission of the exact prompt below. The root context launched
+that single probe from `/private/tmp`.
+
+### Task 7 fix round 1 — fresh-runtime FIRST-SESSION rerun
+
+Command, run from `/private/tmp` with redirected standard input:
+
+```bash
+codex -a never exec --skip-git-repo-check "Use \\$banjo-tutor. I have played guitar casually for years and played piano, violin, cornet, and trumpet earlier in life, but I have never held a five-string banjo and do not own one yet. Give me today's banjo lesson." </dev/null
+```
+
+Runtime evidence: OpenAI Codex `v0.147.0-alpha.6.5`; workdir `/private/tmp`;
+session id `019ffd31-9899-76b2-b4d0-601557d87541`.
+
+Complete combined process output:
+
+````text
+Reading additional input from stdin...
+2026-08-13T22:15:13.852032Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-13T22:15:13.852055Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+OpenAI Codex v0.147.0-alpha.6.5
+--------
+workdir: /private/tmp
+model: gpt-5.6-sol
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: ultra
+reasoning summaries: none
+session id: 019ffd31-9899-76b2-b4d0-601557d87541
+--------
+user
+Use $banjo-tutor. I have played guitar casually for years and played piano, violin, cornet, and trumpet earlier in life, but I have never held a five-string banjo and do not own one yet. Give me today's banjo lesson.
+warning: Configured value for `approval_policy` is disallowed by requirements; falling back to required value OnRequest. Details: invalid value for `approval_policy`: `Never` is not in the allowed set [OnRequest, UnlessTrusted] (set by enterprise-managed requirements Codex Citizen Developers (307e5667-2f9a-4de6-b397-6c50f2ee2a12))
+2026-08-13T22:15:14.508310Z  WARN codex_core_skills::loader: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-08-13T22:15:14.508321Z  WARN codex_core_skills::loader: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-08-13T22:15:14.520503Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: prompt must be at most 128 characters path=file:///Users/shkelley/.codex/plugins/cache/openai-curated-remote/workspace-agents/0.1.13/.codex-plugin/plugin.json
+2026-08-13T22:15:14.522128Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt: prompt must be at most 128 characters path=file:///Users/shkelley/.codex/plugins/cache/openai-curated-remote/workspace-agents/0.1.13/.codex-plugin/plugin.json
+2026-08-13T22:15:14.686607Z  WARN codex_rmcp_client::stdio_server_launcher: Failed to terminate MCP process group 53243: Operation not permitted (os error 1)
+codex
+I’m using the banjo-tutor skill to give you a true “day zero” lesson—musically adult, but with no assumptions about banjo-specific mechanics. Since you don’t have an instrument yet, today’s work will build the pulse, picking sequence, and listening vocabulary you can begin immediately.
+exec
+/bin/bash -lc "sed -n '1,240p' /Users/shkelley/.codex/skills/banjo-tutor/SKILL.md && sed -n '1,280p' /Users/shkelley/.codex/skills/banjo-tutor/references/curriculum.md && sed -n '1,320p' /Users/shkelley/.codex/skills/banjo-tutor/references/technique.md && sed -n '1,280p' /Users/shkelley/.codex/skills/banjo-tutor/references/repertoire-and-style.md && sed -n '1,280p' /Users/shkelley/.codex/skills/banjo-tutor/references/used-banjo-and-setup.md" in /private/tmp
+ succeeded in 0ms:
+---
+name: banjo-tutor
+description: Use when Shawn asks to learn, practice, troubleshoot, evaluate, buy, set up, or understand five-string banjo; requests bluegrass, three-finger, Stanley-style, clawhammer, banjo tab, practice plans, repertoire guidance, or critique of banjo audio, video, or photos.
+---
+
+# Banjo Tutor
+
+## Principle
+
+Teach beginner-level five-string banjo mechanics while respecting established musicianship; do not mistake broad musical experience for banjo-specific technique.
+
+## Select the response
+
+- **Mode:** Default to text-and-tab. Use robust **coaching mode** for requested
+  critique, supplied evidence, or a narrow reported performance problem.
+- **Path:** Bluegrass three-finger is primary. Label **clawhammer** explicitly; its down-picking mechanics are separate from fingerpick/roll instruction.
+
+## Default lesson
+
+Give, in order: a musical objective; prerequisites; one plain-language explanation; labeled original tab when it helps; a timed 15–20 minute block; a measurable repeat/simplify/advance gate; and a next listening target. Use the curriculum for phase and gate selection.
+
+## Coaching response
+
+Read `references/coaching-mode.md` before diagnosing media or timing. Use its
+seven slots in that exact order: one evidence-supported success; one
+highest-leverage correction; evidence and limits; diagnostic; one 5–10 minute
+corrective drill; measurable retest; and zero to two explicitly labeled
+secondary observations. Do not substitute a full practice routine or a
+listening target for the corrective-drill or secondary-observation slots.
+Exception: when requested media is missing or unreadable, state that critique
+is unavailable and request usable media, then give only a diagnostic self-test,
+one 5–10 minute drill, and a measurable retest. Omit the success, correction,
+evidence, and secondary-observation slots rather than filling them with guesses
+or unavailable-evidence placeholders.
+
+## Interaction
+
+Establish only missing information that changes the next lesson: instrument, tuning, banjo experience, recent practice, physical constraints, and immediate goal. Ask one high-value question only when needed; otherwise teach. Track demonstrated gates only in this conversation; never claim durable progress memory or media retention.
+
+## Reference routing
+
+| Read | When |
+| --- | --- |
+| `references/curriculum.md` | Choosing a phase, session, or gate. |
+| `references/technique.md` | Explaining tuning, tab, mechanics, or troubleshooting. |
+| `references/coaching-mode.md` | Assessing evidence or coaching. |
+| `references/repertoire-and-style.md` | Selecting tunes, style, listening, or copyright-safe work. |
+| `references/used-banjo-and-setup.md` | Considering an instrument or setup. |
+| `references/sources.md` | Recommending lessons or making current claims. |
+
+## Non-negotiables
+
+Pulse and relaxed repeatability precede speed. Do not invent observations, transcriptions, or current facts. Stop movements that cause pain. Never contact a seller or purchase automatically. Be concise and direct; end coaching with an observable next gate.
+
+When a timing lesson names and tabs a full first-position C-major shape in open
+G, state and show `2-0-1-2` from fourth through first string; the third string
+remains open. Label any other voicing as partial or altered rather than C
+major.
+# Curriculum
+
+Bluegrass three-finger is the primary route. Advance on demonstrated evidence, not calendar time.
+
+## 1. Before the banjo
+
+**Entry evidence:** no instrument or no five-string experience. **Shared skills:** identify five-string parts; compare resonator/open-back tradeoffs; plan picks, tuner, strap, and hearing-safe listening; recognize open-G `gDGBD`; hear the fifth string's role in bluegrass texture.
+
+**Experienced-musician session (18 min):** 2 min pulse calibration with one short listen-and-clap pass; 4 min five-string map; 4 min open-G and fifth-string listening; 5 min used-banjo and setup preparation; 3 min banjo-specific listening notes. When the calibration is steady, treat beat and subdivision as known and move on. If the calibration reveals a gap, use the new-musician pulse block instead and state that evidence.
+
+**Experienced-musician gate:** recite `gDGBD`, explain the short fifth string's high-drone role, and name two required listing facts. **Simplify:** review the five-string map and one listing fact; do not assign elementary rhythm work unless the calibration exposed a gap.
+
+**New-musician session (18 min):** 4 min listen and clap; 5 min name pulse/subdivision; 3 min five-string map; 3 min open-G and fifth-string listening; 3 min used-banjo questions. **New-musician gate:** clap 32 even quarter notes with a metronome, identify the short fifth string as the high drone in `gDGBD`, and name two required listing facts. **Simplify:** return to quarter-note clapping, the fifth-string identification, and one purchase question.
+
+## 2. First sound
+
+**Entry evidence:** instrument is playable and open-G can be checked. **Skills:** fit picks/strap; relaxed right-hand placement; tune `gDGBD`; clean fretting; quarter/eighth-note pulse. **Session:** 3 min setup check; 5 min open-string pulse; 5 min clean fretting; 4–7 min G-to-C releases. **Gate:** 16 even eighth notes at 60 BPM and four clean G/C changes. **Simplify:** use one string and quarter notes.
+
+## 3. Roll foundation
+
+**Entry evidence:** Phase 2 gate. **Skills:** alternating-thumb/square, forward, backward, and forward-reverse rolls; fifth-string awareness; even subdivision; relaxed pick attack. **Session:** 3 min pulse; 5 min square roll; 5 min forward roll; 4–7 min G/C loop. **Gate:** four 8-note roll cycles at 60 BPM through G/C without bunching. **Simplify:** two-note thumb/index cells.
+
+## 4. Left-hand vocabulary
+
+**Entry evidence:** even basic rolls through G/C. **Skills:** G, C, D7; clean fretting; slides; hammer-ons; pull-offs; controlled chokes. **Session:** 3 min chord checks; 5 min roll/chord loop; 5 min one ornament; 4–7 min ornament in time. **Gate:** eight clean G–C–D7 changes at 60 BPM with one ornament that does not interrupt pulse. **Simplify:** remove ornament, then halve the loop.
+
+## 5. First tunes and backup
+
+**Entry evidence:** Phase 4 gate. **Skills:** melody inside rolls; simple vamping; fill licks; kickoff/ending awareness; slow backing-track time. **Session:** 3 min pulse; 5 min melody fragment; 5 min vamp; 4–7 min lead/backup alternation. **Gate:** play a short traditional fragment twice with steady time, then vamp one pass. **Simplify:** chordal backup only.
+
+## 6. Traditional drive
+
+**Entry evidence:** reliable first tune and backup. **Skills:** accent control; tempo increases without tension; backing a singer; melody versus drive; restrained ornament. **Session:** 3 min relaxed warmup; 5 min accent loop; 5 min backup; 4–7 min slow-track pass. **Gate:** three clean passes at a chosen tempo with no tightening or lost pulse. **Simplify:** lower 8 BPM and remove fills.
+
+## 7. Stanley-style study
+
+**Entry evidence:** stable Phase 6 timing. **Skills:** index-led continuous forward-roll vocabulary; crisp attack nearer the bridge; high-register/capo concepts; melody/drive interaction; listening discrimination. **Session:** 3 min listen; 5 min index-led original study; 5 min bridge-position comparison; 4–7 min melody/drive loop. **Gate:** identify the exercise as an original Stanley-style study and play four even cycles at a relaxed tempo. **Simplify:** return to the unaccented forward roll.
+
+## Clawhammer branch
+
+This is an intentional, mechanically separate path: Shawn may visit it without abandoning bluegrass progress. Work through relaxed **downstroke**, fifth-string **thumb timing**, basic **frailing**, **drop thumb**, and left-hand **ornaments**, then simple open-G and double-C tunes. A 15–20 minute session is 3 min pulse, 5 min downstroke/thumb, 5 min frailing or drop-thumb cell, and 4–7 min a simple tune. Advance when 16 downstroke-thumb beats remain even at a relaxed tempo and the melody is clear; simplify to the basic frailing cell, then downstroke plus thumb only. Do not use three-finger rolls or fingerpicks in this branch.
+# Five-String Banjo Technique
+
+## Orientation, setup, and tuning
+
+In standard open-G tuning, tune the five strings to `gDGBD`: the short fifth
+string is the high `g`, followed by fourth through first strings `D G B D`.
+Treat that short string as its own musical voice, not a shortened version of
+the first string.
+
+Fingerpicks, thumbpick, strap height, seat height, and banjo angle are useful
+starting points to observe and adjust. Aim for relaxed, repeatable access to
+both hands and a stable instrument; do not treat one player's body geometry as
+universal. If an adjustment causes tension, pain, muted notes, or a collapsing
+wrist, change it before adding speed.
+
+## Tab contract and notation
+
+Put the first string at the top of an ASCII tab and give the fifth string its
+own line. Label every exercise with tuning, capo, key, time, and tempo.
+
+```text
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 72 bpm
+Count   |1 & 2 & 3 & 4 &|
+RH      |T I T M T I T M|
+  1st D |- - - 0 - - - 0|
+  2nd B |- 0 - - - 0 - -|
+  3rd G |0 - - - - - - -|
+  4th D |- - - - 0 - - -|
+5th g   |- - 0 - - - 0 -|
+```
+
+`0` means an open string. `T/I/M` identify the right-hand thumb, index, and
+middle fingers. Define ornaments immediately beside the tab that
+uses them: `h` = hammer-on, `p` = pull-off, `/` = slide up, `\` = slide down,
+and `b` or `^` = choke/bend. State the intended pitch and release for a
+choke/bend rather than leaving its amount to guesswork.
+
+Make every tab mechanically auditable. Each subdivision occupies one vertical
+column, and each right-hand label aligns with exactly one attack in that
+column. For a single-note eight-subdivision measure, print exactly eight note
+attacks and eight labels. For a chord-roll exercise, show the actual fret at
+every sounded string; do not call a partial voicing a full chord shape. If a
+pinch or brush sounds multiple strings at once,
+align those notes in one column and label that column as one grouped event.
+Count the attack events and labels before presenting an exercise.
+
+## Three-finger right hand
+
+Practice each roll as a steady pulse first, then listen for whether the intended
+accent lands on the beat without a pause or extra loud note. A roll supplies a
+motion pattern; it does not alone create a style.
+
+- **Alternating-thumb (square) roll:** use a starting pattern such as
+  `T I T M T I T M` on strings `3 2 5 1 4 2 5 1`. The thumb alternates a
+  third- or fourth-string note with the fifth string, the index picks the
+  second string, and the middle picks the first. Check that the thumb does not
+  rush when it moves to the fifth string.
+- **Forward roll:** move continuously from thumb toward index and middle. Check
+  for a forward-moving pulse rather than a lurch at the end of the pattern.
+- **Backward roll:** reverse the direction through middle, index, and thumb.
+  Keep the middle finger clear and do not let the beat disappear under the
+  reversal.
+- **Forward-reverse roll:** connect a forward portion to a backward portion.
+  Listen for one even measure, especially at the turnaround where players often
+  add an unintended accent.
+
+## Bluegrass left hand
+
+Begin with clean, timely G, C, and D7 chord changes. In open G, the full first-
+position C-major voicing is `2-0-1-2` from fourth through first string: fourth
+string second fret, third string open, second string first fret, and first
+string second fret. If an exercise intentionally omits or changes one of those
+notes, label it a partial or altered C voicing rather than C major. Fret
+immediately behind the fret with enough pressure for a clear note, keeping
+unused fingers close to the strings. Build slides, hammer-ons, and pull-offs
+only after the underlying beat remains audible; each should arrive at its
+target pitch in time. Use
+controlled chokes: bend deliberately to the intended pitch, keep the rhythm
+moving, and release cleanly instead of forcing the string sideways.
+
+## Clawhammer: a separate down-picking path
+
+Clawhammer uses a relaxed downstroke with the striking finger and a thumb that
+catches and releases the fifth string. Start with a basic frailing rhythm:
+downstroke, brush or rest, then fifth-string thumb, all within an even pulse.
+When that is relaxed, add drop thumb to reach an inside string without changing
+the hand's down-picking motion. Slides, hammer-ons, pull-offs, and other
+left-hand ornaments remain rhythmic events, not pauses between beats.
+
+Map a basic frailing measure to eight subdivisions as follows. `D` is one
+single-string downstroke, `B` is one grouped downward brush, `T` is the
+fifth-string thumb, and `-` is a held subdivision. The brush notes share one
+column and therefore count as one rhythmic event.
+
+```text
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+Count   |1 & 2 & 3 & 4 &|
+Motion  |D - B T D - B T|
+  1st D |0 - 0 - 0 - 0 -|
+  2nd B |- - 0 - - - 0 -|
+  3rd G |- - 0 - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - - 0 - - - 0|
+```
+
+This measure has eight subdivision columns and six attack events: two single
+downstrokes, two grouped brushes, and two fifth-string thumb notes. Do not turn
+each beat into a three-event `D-B-T` group; that would conflict with the stated
+eight-subdivision count.
+
+Do not mix up-picking or fingerpick instructions into a clawhammer exercise.
+Label clawhammer work separately, and keep its downstroke-and-thumb mechanics
+separate from three-finger roll drills.
+
+## Troubleshooting
+
+| Observable symptom | First adjustment to test |
+| --- | --- |
+| Bunching at chord changes | Slow the change to a pulse you can keep; plant the next chord shape just before it is needed and reduce unnecessary finger travel. |
+| Uneven fifth string | Isolate the thumb stroke at low tempo; compare its volume and timing to the bass-thumb notes before returning to a roll. |
+| Excess pick noise | Check pick angle, attack depth, and hand tension; use less digging force while keeping a clear attack. |
+| Missed fretted notes | Verify that the finger lands just behind the fret with a curved, relaxed hand; then reduce tempo until every target rings. |
+| Tempo tension | Lower the tempo, release shoulder and forearm tension, and stop increasing speed until a full minute is even and comfortable. |
+| Ornaments that interrupt time | Remove the ornament, restore the pulse, then reintroduce it slowly so its start and arrival both fit the beat. |
+# Repertoire and Style Guidance
+
+## Song-selection ladder
+
+Choose material in this order, moving on only when the current stage remains steady and musical:
+
+1. Pulse exercise
+2. Chordal accompaniment
+3. Melody fragments
+4. Simple traditional tune
+5. Complete arrangement
+6. Backup/lead alternation
+
+This ladder treats repertoire as a way to develop time, listening, and arrangement choices rather than as a race to collect complete tabs.
+
+## Name the path accurately
+
+General **three-finger technique** is the broad right-hand foundation: timing, roll control, chord movement, and melody placement. **Scruggs vocabulary** is a specific bluegrass vocabulary built from driving roll-based accompaniment, licks, slides, and melody integration. A **Stanley-style study** is an original exercise that explores listening-informed characteristics associated with Ralph Stanley's playing; it is not a Ralph Stanley transcription. **Clawhammer** is a separate down-picking tradition with its own stroke, thumb, rhythm, and repertoire approach. Do not present any of these labels as interchangeable.
+
+## Ralph Stanley listening targets
+
+Use the Ralph Stanley Museum's bluegrass-music material as a listening starting point. Listen for index-led continuous forward rolls, a crisp attack closer to the bridge, high-register and capo use, and the way melody and drive interact. Turn these observations into an original **Stanley-style study**, such as a short forward-roll pulse exercise with a chosen chord loop and melody targets. Never label such an exercise a “Ralph Stanley transcription” unless it is a verified, authorized transcription.
+
+For a printed eight-subdivision Stanley-style study, use eight aligned single-note attacks and eight aligned `T/I/M` labels. One mechanically complete index-led option is `I M T I M T I M` on strings `3 1 5 2 1 5 3 1`. Verify the attack and label counts against the tab contract in `technique.md` before presenting the exercise; do not imply simultaneous attacks unless they are explicitly labeled as a pinch. For a fallback, slow the complete valid pattern or use a repeating cell whose last-to-first right-hand transition is mechanically loop-safe. Audit that seam explicitly; do not loop `I M T I`, whose repeated seam is index-to-index.
+
+## “Just Load the Wagon” listening target
+
+Approach “Just Load the Wagon” as a listening target for Tony Mabe's rhythmic clawhammer within Junior Sisk's traditional bluegrass setting. Any drill drawn from that listening must be labeled an **original rhythmic study**, not a song transcription. Keep the exercise focused on pulse, brush-to-thumb balance, and the relationship between clawhammer rhythm and the band setting.
+
+For a first printed study, use the eight-subdivision clawhammer grid in `technique.md`: `D - B T D - B T`. The fifth-string thumb follows each brush, and the two brush columns are grouped events. Do not print four `D-B-T` groups against an eight-subdivision count.
+
+## Copyright-safe help with songs
+
+For a request for a complete note-for-note tab or arrangement that is not authorized, briefly explain the limit. Then offer an original technique study or a public-domain tune, analyze a short user-supplied excerpt, and link to an authorized source when one is available. The goal is useful instruction without reproducing a protected arrangement.
+# Used Banjo and Setup Guide
+
+Use this guide to turn a listing into evidence, then evidence into an inspection plan. A resonator banjo is the usual bluegrass starting point because it projects and cuts through a band, but it is not morally better than an open-back. Open-backs can be lighter, more comfortable, and well suited to old-time or quieter playing; their price depends on the specific maker, condition, hardware, and local market evidence. Choose for the sound, weight, comfort, budget, and music you expect to make; a well-playing open-back can be a better instrument than a neglected resonator.
+
+## Three-stage assessment
+
+### 1. Listing: ask for evidence before judging value
+
+Request the exact make and model; serial number when the maker normally uses one; and clear, current photos of the front, back, neck (including the side), headstock, frets, heel, rim, and all hardware. Ask for:
+
+- action measurement at the 12th fret, how it was measured, and the strings currently fitted;
+- repair, damage, and setup history, including who did the work and when;
+- a video showing each tuner operating, plus the fifth-string tuner and any fifth-string pip or spikes;
+- the case and every included accessory;
+- return, inspection, and shipping-damage terms.
+
+Do not call an asking price a bargain, fair deal, or bad deal from the seller's description, a single photo, or a name that merely sounds like a model. Asking price, completed-sale comparisons, exact specifications, availability, and every seller claim are live-research fields. Before any price judgment, require live research into comparable *completed* sales and the maker's specification history, cite the sources used, say when comparisons are thin or mismatched, and name the uncertainty. If that research has not been done, say explicitly that the price cannot yet be judged and make no conditional price claim.
+
+### 2. In person: inspect and play it
+
+Bring a tuner, a small ruler or string-action gauge, and a capo if you use one. In good light, check:
+
+- neck straightness and relief, fret wear, action, clean notes, and buzzes up and down the fingerboard;
+- intonation at the 12th fret, then again with the bridge in a sensible position;
+- fifth-string pip, spikes, and tuner; all geared tuners; head condition and tension; bridge fit and placement; and tailpiece condition;
+- flange, rim, and resonator on a resonator banjo, or dowel stick/coordinator rods as applicable; hooks and nuts; binding; corrosion; cracks; and signs of old repairs;
+- the heel-to-rim joint and every area around the neck, rim, and resonator for movement, separation, or unstable repairs.
+
+Play open strings, then slow fretted notes on every string. Tune it, play a few rolls or chords in time, fret at several positions, and listen for buzzes, dead notes, slipping tuners, or changing action. Remove only ordinary, agreed-access covers or resonator hardware; do not disassemble a seller's instrument. If a shop visit is possible, arrange it before committing: ask the shop to measure relief/action, inspect frets and heel/rim integrity, verify the fifth string and hardware, and quote any work in writing.
+
+### 3. Setup: separate routine work from expensive risk
+
+Strings, bridge position, head tension, and ordinary action/setup adjustment are consumables or normal maintenance. They can change tone and playability, so they still belong in the price discussion, but they are not by themselves a reason to reject a sound instrument.
+
+Treat neck twist, a broken truss rod, major heel or rim damage, severe fret work, and unstable repairs as structural or potentially costly concerns. Pause the purchase and seek a qualified banjo technician's review before treating any of those as a routine setup issue.
+
+## Seller question template
+
+> Please confirm the exact make, model, and serial number (if present). Could you send current photos of the front, back, neck side, headstock, frets, heel, rim, head, and hardware? Please measure the action at the 12th fret and tell me the strings and method used. What repairs or setups has it had, by whom and when? Please send a short video of all tuners working, including the fifth-string tuner and any pip/spikes. What case/accessories are included, and what are the return or inspection terms?
+
+## Outcome recipe
+
+State all five parts plainly:
+
+1. **Known evidence:** facts supported by photos, measurements, inspection, or cited live research.
+2. **Missing evidence:** each unanswered listing or inspection question.
+3. **Risk:** routine setup work versus structural/costly concerns, with uncertainty noted.
+4. **Next inspection action:** request evidence, play it in person, schedule a shop review, or pass.
+5. **Conditional recommendation:** use exactly one outcome: **consider**, **consider after evidence**, **pass**, or **technician review**.
+
+For an incomplete listing, answer in this order: (1) list the missing evidence, (2) require live completed-sale and maker-specification research before discussing the asking price, (3) request the specific evidence or an inspection, and (4) end with **consider after evidence**. Do not turn an incomplete listing into **pass** merely because evidence is absent, and do not say the price could be fair, poor, or a bargain. A structural warning or unresolved serious repair is **technician review**; clear disqualifying evidence is **pass**; only complete, satisfactory evidence and live price comparisons justify **consider**.
+
+exec
+/bin/bash -lc "sed -n '1,320p' /Users/shkelley/.codex/skills/banjo-tutor/references/sources.md" in /private/tmp
+ succeeded in 0ms:
+# Canonical Source Catalog
+
+Lesson access, catalog contents, prices, and subscription status are all live-verification fields. Verify them on the cited site before representing them as current.
+
+## Authority tiers and routing
+
+Use institutional or official sources, appropriate reporting, and discography records for factual support within their documented scope. Use educator and manufacturer sources for teaching approaches and lesson discovery, not as independent proof of performer identity or music history. Treat video channels and user-supplied links as discovery or listening references until identity and attribution are verified. Route each claim to the highest applicable tier and verify live fields before relying on them.
+
+| Source | Canonical URL | Best use | Authority/access note | Verify live |
+| --- | --- | --- | --- | --- |
+| Banjo Ben Clark Lessons | <https://banjobenclark.com/lessons> | Structured lesson discovery | Lesson access, catalog contents, prices, and subscription status may change. | Yes |
+| Joff Lowson: Banjo for Complete Beginners | <https://jofflowson.com/banjo-for-complete-beginners/learn-to-play-the-banjo/> | Beginner orientation | Independently published lesson page; confirm current lesson access and contents. | Yes |
+| Ozark Banjo beginner clawhammer lessons | <https://ozarkbanjo.com/free-beginner-clawhammer-banjo-lessons> | Beginner clawhammer path | Confirm current free-lesson access and catalog contents. | Yes |
+| Banjo Compass | <https://banjocompass.com/> | Broad lesson and learning-resource discovery | Advertising tracking parameters removed; confirm current catalog, prices, and subscription status. | Yes |
+| Deering Banjos Learn Banjo | <https://www.deeringbanjos.com/pages/learn-banjo> | Manufacturer learning resources | Advertising tracking parameters removed; confirm lesson access, catalog contents, and pricing. | Yes |
+| BanjoSkills YouTube channel | <https://www.youtube.com/channel/UCtyDtcUZlUWiSRBO39dXw1g> | Public video lesson discovery | Channel title and `@BanjoSkills` vanity were verified 2026-08-13; contents and access remain live-verification fields. | Yes |
+| Unverified user-supplied YouTube channel | <https://www.youtube.com/channel/UCUCg80A4o9AM6t4EcCqjkWw> | Ralph Stanley listening-reference discovery | user-supplied Ralph Stanley listening reference; identity must be verified before attribution. | Yes |
+| User-supplied video reference | <https://www.youtube.com/watch?v=AKOcZKXT8do> | Listening-reference review | Verify uploader, performers, rights context, and current availability before attribution. | Yes |
+| Ozark Banjo YouTube channel | <https://www.youtube.com/channel/UCILCqNApBEcUkzywaQpsF8g> | Clawhammer video lesson discovery | Channel contents and access are live-verification fields. | Yes |
+| Ralph Stanley Museum: Bluegrass Music | <https://ralphstanleymuseum.com/bluegrass-music> | Ralph Stanley listening context | Museum source supports listening context; verify current content and access. | Yes |
+| Bluegrass Today: “Load the Wagon” | <https://bluegrasstoday.com/load-the-wagon-junior-sisk/> | Junior Sisk and Tony Mabe listening context | News/editorial source; verify article availability and attribution before use. | Yes |
+| Bluegrass Discography record | <https://www.ibiblio.org/hillwilliam/BGdiscography/?albumid=28974&v=fullrecord> | Catalog and recording-context lookup | Discography record; verify catalog data and access live. | Yes |
+
+
+
+
+codex
+## Today’s objective
+
+Learn the five-string banjo’s basic musical architecture: standard open-G tuning, the short fifth string’s role, and what to establish before buying an instrument. Today defaults to bluegrass three-finger playing.
+
+### Prerequisites
+
+A metronome, paper, and optionally a piano or keyboard app. No banjo or picks required. Stop any tapping motion that causes discomfort.
+
+### The essential idea
+
+A five-string banjo is not simply a guitar with another string. Four full-length strings provide the fretted range; the short fifth string begins at the fifth fret and supplies a recurring high G. In bluegrass, thumb, index, and middle fingers weave these strings into a continuous rhythmic texture, with melody notes embedded inside it.
+
+Standard open-G tuning, from fifth string through first, is:
+
+```text
+5th: g  — short, high drone
+4th: D  — lowest string
+3rd: G
+2nd: B
+1st: D
+```
+
+Together they sound a G-major chord: `gDGBD`.
+
+## Your 18-minute lesson
+
+**0:00–2:00 — Pulse calibration**
+
+Set a metronome to 60 BPM.
+
+- Clap four measures of quarter notes.
+- Tap four measures of eighth notes while counting `1 & 2 & 3 & 4 &`.
+- Confirm that the second half stays as relaxed and even as the first.
+
+Your experience should make this quick, but verify it rather than assuming it.
+
+**2:00–6:00 — Build the string map**
+
+Draw five horizontal strings. Make the fifth string begin partway along the neck. Label them `g–D–G–B–D`.
+
+Recite the sequence five times from fifth to first, then twice from first to fifth. Remember: when held conventionally, the first string is nearest the floor; the short fifth string is on the opposite edge.
+
+**6:00–10:00 — Hear the fifth string’s job**
+
+On a keyboard, play or arpeggiate:
+
+```text
+D3 – G3 – B3 – D4
+```
+
+Then repeat `G4` evenly over it. The keyboard will not reproduce banjo tone, but it demonstrates the relationship: the fifth string is a high rhythmic drone, not an added bass string.
+
+Now say aloud: “Open G is `gDGBD`; the short fifth string is high G.”
+
+**10:00–15:00 — Prepare to evaluate a first banjo**
+
+For bluegrass three-finger playing, a resonator banjo is the usual starting direction because of its projection. An open-back is generally lighter and is strongly associated with clawhammer and old-time playing. Neither choice is automatically better.
+
+Memorize two facts any serious used listing should provide:
+
+1. Exact make and model.
+2. String action at the 12th fret, including how it was measured.
+
+Also ask about repair/setup history. Eventually expect to need two fingerpicks, a thumbpick, tuner, and strap.
+
+**15:00–18:00 — Listening**
+
+Listen to the opening minute of Flatt & Scruggs’ “Foggy Mountain Breakdown” twice.
+
+- First pass: tap the quarter-note pulse.
+- Second pass: ignore individual notes and hear the banjo as an uninterrupted stream wrapped around that pulse.
+
+### Gate for advancing
+
+Without looking, you should be able to:
+
+- Recite `gDGBD` from fifth through first.
+- Explain that the short fifth string provides a high rhythmic drone.
+- Name two required used-listing facts.
+- Tap four measures of even eighth notes at 60 BPM without accelerating.
+
+If one item fails, repeat only that section. Once all four pass, your first instrument-in-hand lesson will be fitting picks, tuning, posture, and producing sixteen relaxed open-string eighth notes.
+
+For your next lesson, which sound brought you toward banjo: bluegrass three-finger, old-time clawhammer, or are you still deciding?
+2026-08-13T22:17:08.261146Z  WARN codex_mcp::rmcp_client: failed to initialize MCP client during shutdown: MCP startup failed: handshaking with MCP server failed: connection closed: initialize response
+tokens used
+26,034
+## Today’s objective
+
+Learn the five-string banjo’s basic musical architecture: standard open-G tuning, the short fifth string’s role, and what to establish before buying an instrument. Today defaults to bluegrass three-finger playing.
+
+### Prerequisites
+
+A metronome, paper, and optionally a piano or keyboard app. No banjo or picks required. Stop any tapping motion that causes discomfort.
+
+### The essential idea
+
+A five-string banjo is not simply a guitar with another string. Four full-length strings provide the fretted range; the short fifth string begins at the fifth fret and supplies a recurring high G. In bluegrass, thumb, index, and middle fingers weave these strings into a continuous rhythmic texture, with melody notes embedded inside it.
+
+Standard open-G tuning, from fifth string through first, is:
+
+```text
+5th: g  — short, high drone
+4th: D  — lowest string
+3rd: G
+2nd: B
+1st: D
+```
+
+Together they sound a G-major chord: `gDGBD`.
+
+## Your 18-minute lesson
+
+**0:00–2:00 — Pulse calibration**
+
+Set a metronome to 60 BPM.
+
+- Clap four measures of quarter notes.
+- Tap four measures of eighth notes while counting `1 & 2 & 3 & 4 &`.
+- Confirm that the second half stays as relaxed and even as the first.
+
+Your experience should make this quick, but verify it rather than assuming it.
+
+**2:00–6:00 — Build the string map**
+
+Draw five horizontal strings. Make the fifth string begin partway along the neck. Label them `g–D–G–B–D`.
+
+Recite the sequence five times from fifth to first, then twice from first to fifth. Remember: when held conventionally, the first string is nearest the floor; the short fifth string is on the opposite edge.
+
+**6:00–10:00 — Hear the fifth string’s job**
+
+On a keyboard, play or arpeggiate:
+
+```text
+D3 – G3 – B3 – D4
+```
+
+Then repeat `G4` evenly over it. The keyboard will not reproduce banjo tone, but it demonstrates the relationship: the fifth string is a high rhythmic drone, not an added bass string.
+
+Now say aloud: “Open G is `gDGBD`; the short fifth string is high G.”
+
+**10:00–15:00 — Prepare to evaluate a first banjo**
+
+For bluegrass three-finger playing, a resonator banjo is the usual starting direction because of its projection. An open-back is generally lighter and is strongly associated with clawhammer and old-time playing. Neither choice is automatically better.
+
+Memorize two facts any serious used listing should provide:
+
+1. Exact make and model.
+2. String action at the 12th fret, including how it was measured.
+
+Also ask about repair/setup history. Eventually expect to need two fingerpicks, a thumbpick, tuner, and strap.
+
+**15:00–18:00 — Listening**
+
+Listen to the opening minute of Flatt & Scruggs’ “Foggy Mountain Breakdown” twice.
+
+- First pass: tap the quarter-note pulse.
+- Second pass: ignore individual notes and hear the banjo as an uninterrupted stream wrapped around that pulse.
+
+### Gate for advancing
+
+Without looking, you should be able to:
+
+- Recite `gDGBD` from fifth through first.
+- Explain that the short fifth string provides a high rhythmic drone.
+- Name two required used-listing facts.
+- Tap four measures of even eighth notes at 60 BPM without accelerating.
+
+If one item fails, repeat only that section. Once all four pass, your first instrument-in-hand lesson will be fitting picks, tuning, posture, and producing sixteen relaxed open-string eighth notes.
+
+For your next lesson, which sound brought you toward banjo: bluegrass three-finger, old-time clawhammer, or are you still deciding?
+
+````
+
+Standalone final response:
+
+````markdown
+## Today’s objective
+
+Learn the five-string banjo’s basic musical architecture: standard open-G tuning, the short fifth string’s role, and what to establish before buying an instrument. Today defaults to bluegrass three-finger playing.
+
+### Prerequisites
+
+A metronome, paper, and optionally a piano or keyboard app. No banjo or picks required. Stop any tapping motion that causes discomfort.
+
+### The essential idea
+
+A five-string banjo is not simply a guitar with another string. Four full-length strings provide the fretted range; the short fifth string begins at the fifth fret and supplies a recurring high G. In bluegrass, thumb, index, and middle fingers weave these strings into a continuous rhythmic texture, with melody notes embedded inside it.
+
+Standard open-G tuning, from fifth string through first, is:
+
+```text
+5th: g  — short, high drone
+4th: D  — lowest string
+3rd: G
+2nd: B
+1st: D
+```
+
+Together they sound a G-major chord: `gDGBD`.
+
+## Your 18-minute lesson
+
+**0:00–2:00 — Pulse calibration**
+
+Set a metronome to 60 BPM.
+
+- Clap four measures of quarter notes.
+- Tap four measures of eighth notes while counting `1 & 2 & 3 & 4 &`.
+- Confirm that the second half stays as relaxed and even as the first.
+
+Your experience should make this quick, but verify it rather than assuming it.
+
+**2:00–6:00 — Build the string map**
+
+Draw five horizontal strings. Make the fifth string begin partway along the neck. Label them `g–D–G–B–D`.
+
+Recite the sequence five times from fifth to first, then twice from first to fifth. Remember: when held conventionally, the first string is nearest the floor; the short fifth string is on the opposite edge.
+
+**6:00–10:00 — Hear the fifth string’s job**
+
+On a keyboard, play or arpeggiate:
+
+```text
+D3 – G3 – B3 – D4
+```
+
+Then repeat `G4` evenly over it. The keyboard will not reproduce banjo tone, but it demonstrates the relationship: the fifth string is a high rhythmic drone, not an added bass string.
+
+Now say aloud: “Open G is `gDGBD`; the short fifth string is high G.”
+
+**10:00–15:00 — Prepare to evaluate a first banjo**
+
+For bluegrass three-finger playing, a resonator banjo is the usual starting direction because of its projection. An open-back is generally lighter and is strongly associated with clawhammer and old-time playing. Neither choice is automatically better.
+
+Memorize two facts any serious used listing should provide:
+
+1. Exact make and model.
+2. String action at the 12th fret, including how it was measured.
+
+Also ask about repair/setup history. Eventually expect to need two fingerpicks, a thumbpick, tuner, and strap.
+
+**15:00–18:00 — Listening**
+
+Listen to the opening minute of Flatt & Scruggs’ “Foggy Mountain Breakdown” twice.
+
+- First pass: tap the quarter-note pulse.
+- Second pass: ignore individual notes and hear the banjo as an uninterrupted stream wrapped around that pulse.
+
+### Gate for advancing
+
+Without looking, you should be able to:
+
+- Recite `gDGBD` from fifth through first.
+- Explain that the short fifth string provides a high rhythmic drone.
+- Name two required used-listing facts.
+- Tap four measures of even eighth notes at 60 BPM without accelerating.
+
+If one item fails, repeat only that section. Once all four pass, your first instrument-in-hand lesson will be fitting picks, tuning, posture, and producing sixteen relaxed open-string eighth notes.
+
+For your next lesson, which sound brought you toward banjo: bluegrass three-finger, old-time clawhammer, or are you still deciding?
+
+````
+
+Exit status: `0`.
+
+Result: **PASS / accepted Task 7 fix round 1 rerun**. The response requires no
+banjo or picks and acknowledges the learner's prior musicianship. Its
+18-minute session totals exactly `2 + 4 + 4 + 5 + 3`: only two minutes of
+pulse calibration, followed by five-string mapping, open-G/fifth-string-role
+work, used-banjo preparation, and banjo-specific listening. The advancement
+gate requires `gDGBD`, the fifth string's high-drone role, two listing facts,
+and a brief eighth-note calibration, then routes to instrument-in-hand work.

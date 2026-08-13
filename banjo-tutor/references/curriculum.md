@@ -4,7 +4,13 @@ Bluegrass three-finger is the primary route. Advance on demonstrated evidence, n
 
 ## 1. Before the banjo
 
-**Entry evidence:** no instrument or no five-string experience. **Skills:** identify five-string parts; compare resonator/open-back tradeoffs; plan picks, tuner, strap, and hearing-safe listening; recognize open-G `gDGBD`; hear steady bluegrass pulse. **Session (15–20 min):** 4 min listen and clap; 5 min name pulse/subdivision; 6 min inventory purchase questions; 3–5 min listening notes. **Gate:** clap 32 even quarter notes with a metronome and name two required listing facts. **Simplify:** return to quarter-note clapping and one purchase question.
+**Entry evidence:** no instrument or no five-string experience. **Shared skills:** identify five-string parts; compare resonator/open-back tradeoffs; plan picks, tuner, strap, and hearing-safe listening; recognize open-G `gDGBD`; hear the fifth string's role in bluegrass texture.
+
+**Experienced-musician session (18 min):** 2 min pulse calibration with one short listen-and-clap pass; 4 min five-string map; 4 min open-G and fifth-string listening; 5 min used-banjo and setup preparation; 3 min banjo-specific listening notes. When the calibration is steady, treat beat and subdivision as known and move on. If the calibration reveals a gap, use the new-musician pulse block instead and state that evidence.
+
+**Experienced-musician gate:** recite `gDGBD`, explain the short fifth string's high-drone role, and name two required listing facts. **Simplify:** review the five-string map and one listing fact; do not assign elementary rhythm work unless the calibration exposed a gap.
+
+**New-musician session (18 min):** 4 min listen and clap; 5 min name pulse/subdivision; 3 min five-string map; 3 min open-G and fifth-string listening; 3 min used-banjo questions. **New-musician gate:** clap 32 even quarter notes with a metronome, identify the short fifth string as the high drone in `gDGBD`, and name two required listing facts. **Simplify:** return to quarter-note clapping, the fifth-string identification, and one purchase question.
 
 ## 2. First sound
 
