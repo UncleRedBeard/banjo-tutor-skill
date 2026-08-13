@@ -602,6 +602,7 @@ folder.
 
 #### TIMING Fix Round 5 response
 
+````markdown
 ### Strongest working element
 
 You report that the forward roll holds at 90 BPM until the G-to-C change. That gives us a specific transition to isolate.
@@ -641,6 +642,7 @@ After eight clean changes, shorten the silence to one roll-note subdivision. Aft
 ### Measurable retest
 
 At 70 BPM with no inserted silence, play G for one measure and C for one measure. Pass when you make eight clean changes consecutively with evenly spaced roll notes and an on-time C downbeat. Then try 75 BPM. Advance in 5-BPM steps only after passing; stop at the first tempo where bunching returns.
+````
 
 #### TIMING Fix Round 5 rubric score
 
