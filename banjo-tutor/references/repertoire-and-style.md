@@ -21,7 +21,7 @@ General **three-finger technique** is the broad right-hand foundation: timing, r
 
 Use the Ralph Stanley Museum's bluegrass-music material as a listening starting point. Listen for index-led continuous forward rolls, a crisp attack closer to the bridge, high-register and capo use, and the way melody and drive interact. Turn these observations into an original **Stanley-style study**, such as a short forward-roll pulse exercise with a chosen chord loop and melody targets. Never label such an exercise a “Ralph Stanley transcription” unless it is a verified, authorized transcription.
 
-For a printed eight-subdivision Stanley-style study, use eight aligned single-note attacks and eight aligned `T/I/M` labels. One mechanically complete index-led option is `I M T I M T I M` on strings `3 1 5 2 1 5 3 1`. Verify the attack and label counts against the tab contract in `technique.md` before presenting the exercise; do not imply simultaneous attacks unless they are explicitly labeled as a pinch.
+For a printed eight-subdivision Stanley-style study, use eight aligned single-note attacks and eight aligned `T/I/M` labels. One mechanically complete index-led option is `I M T I M T I M` on strings `3 1 5 2 1 5 3 1`. Verify the attack and label counts against the tab contract in `technique.md` before presenting the exercise; do not imply simultaneous attacks unless they are explicitly labeled as a pinch. For a fallback, slow the complete valid pattern or use a repeating cell whose last-to-first right-hand transition is mechanically loop-safe. Audit that seam explicitly; do not loop `I M T I`, whose repeated seam is index-to-index.
 
 ## “Just Load the Wagon” listening target
 

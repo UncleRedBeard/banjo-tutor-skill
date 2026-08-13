@@ -66,11 +66,13 @@ fingers.
    and 1 separately. This checks the shape, not the timing diagnosis. Then
    prescribe one 5–10 minute simplification. A safe first drill uses the
    learner's usual roll at a slower named tempo, ends the G measure completely,
-   mutes or releases the last G attack, leaves a measured silent beat to form
-   C, and begins the C measure only after the shape is ready. Do not move a
-   fretting finger while its G-string note is still intended to ring. Reduce
-   the silent gap only after clean repeats; do not substitute a new roll for
-   the learner's unspecified usual pattern.
+   mutes or releases the last G attack, and begins the C measure only after the
+   shape is ready. Make the reduction dimensionally explicit: start with one
+   quarter-note beat (two eighth-note subdivisions), reduce it to one
+   eighth-note subdivision after clean repeats, then use no added gap. Never
+   describe equivalent durations as a reduction. Do not move a fretting finger
+   while its G-string note is still intended to ring, and do not substitute a
+   new roll for the learner's unspecified usual pattern.
 4. Gate advancement: require a defined number of clean repeats at the current
    tempo (for example, eight clean changes in a row with no bunched roll
    notes). If it fails, simplify or lower the tempo; only then add the full

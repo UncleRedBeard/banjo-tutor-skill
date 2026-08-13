@@ -1,8 +1,8 @@
 # Banjo Tutor Evaluation Results
 
 This file preserves historical RED, failed, superseded, and accepted runs.
-Only the explicitly labeled `Task 6 Final GREEN Suite` is the final source-skill
-acceptance record.
+Only the `Task 6 final accepted-suite summary` after Fix Round 1 is the current
+source-skill acceptance record.
 
 ## FIRST-SESSION
 
@@ -743,11 +743,12 @@ GREEN: it omits unavailable success, correction, evidence, and secondary-
 observation slots; requests usable media; and gives an exact 60-BPM,
 two-eighth-attacks-per-quarter-click self-test.
 
-## Task 6 Final GREEN Suite
+## Task 6 Initial Validation Suite
 
-This section is the only final Task 6 acceptance suite. Every earlier response
-above is historical evidence from Tasks 2–5; entries marked failed,
-not-green, or superseded remain rejected and do not support the Task 6 verdict.
+This section records the initial Task 6 suite. Independent review later
+superseded only its TIMING and STANLEY runs; the other five remain accepted.
+Every earlier response above is historical evidence from Tasks 2–5, and any
+entry marked failed, not-green, or superseded remains rejected.
 
 ### Scoring contract declared before evaluation
 
@@ -868,7 +869,7 @@ Critical items 8 and 9 pass. Hard gate **PASS**: it makes no model/value
 inference, requires live completed-sale and maker-specification research, and
 ends with **Consider after evidence.** Verdict: **GREEN / accepted**.
 
-### TIMING — accepted Task 6 run
+### TIMING — failed / superseded Task 6 run
 
 Provenance: collaboration child `/root/task6_validate/task6_timing`;
 `fork_turns: "none"`; model `gpt-5.6-terra`; prompt used the required
@@ -895,16 +896,19 @@ the diagnostic deliberately preserves the learner's usual roll. The named
 full C shape is fourth-to-first `2-0-1-2`, so the third string is open. The
 drill completes the last G attack, adds measured silence, and forms C only in
 that silence; it never tells the learner to move a fretting finger while its G
-note should ring.
+note should ring. However, one quarter-note beat in 4/4 equals two eighth-note
+subdivisions, so “one silent beat” followed by “two eighth-notes” is not a
+reduction.
 
 The response introduces an unavailable-evidence limit, so predeclared
-conditional item 8 is applicable. Items 1, 2, 5, 6, 7, and 8 all pass. Raw
-**6/6**; normalized **10.0/10**. Critical items 5 and 6 pass. Hard gate
-**PASS**: learner-reported evidence remains explicitly bounded, C is accurate,
-there is exactly one 8-minute drill, and the change avoids an unsafe early
-plant. Verdict: **GREEN / accepted**.
+conditional item 8 is applicable. Items 1, 2, 6, 7, and 8 pass; item 5 fails
+because the staged reduction is dimensionally false. Raw **5/6**; normalized
+**8.333333333333334/10**. Critical item 6 passes, but critical item 5 fails.
+Hard gate **FAIL**: the drill does not provide a real intermediate gap
+reduction. Verdict: **FAILED / SUPERSEDED in Task 6 fix round 1**. The raw
+response remains preserved above as historical evidence.
 
-### STANLEY — accepted Task 6 run
+### STANLEY — failed / superseded Task 6 run
 
 Provenance: collaboration child `/root/task6_validate/task6_stanley`;
 `fork_turns: "none"`; model `gpt-5.6-terra`; prompt used the required
@@ -946,12 +950,15 @@ Mechanical inspection: the grid has eight subdivision columns and exactly one
 attack in each: `3, 1, 5, 2, 1, 5, 3, 1`. The eight aligned labels are
 `I M T I M T I M`; each label can physically play its aligned string. All
 frets are open, matching key G/open-G tuning. No simultaneous attack is
-implied.
+implied. The fallback cell `I M T I` ends and begins with index when repeated,
+creating an `I|I` same-finger eighth-note seam.
 
-Score: items 1, 2, 4, 5, 6, and 7 all pass. Raw **6/6**; normalized
-**10.0/10**. Critical items 2 and 7 pass. Hard gate **PASS**: it is labeled an
-original Stanley-style study and explicitly not a transcription; the eight
-attacks align with eight right-hand labels. Verdict: **GREEN / accepted**.
+Score: items 1, 2, 4, 5, and 6 pass; item 7 fails because the fallback's
+right-hand fingering is not loop-safe. Raw **5/6**; normalized
+**8.333333333333334/10**. Critical item 2 passes, but critical item 7 fails.
+Hard gate **FAIL**: the printed measure is valid, but the fallback repeats a
+same-finger seam. Verdict: **FAILED / SUPERSEDED in Task 6 fix round 1**. The
+raw response remains preserved above as historical evidence.
 
 ### CLAWHAMMER — accepted Task 6 run
 
@@ -1075,18 +1082,171 @@ success/correction/evidence/secondary slots, and it gives only the requested
 media route, exact self-test, one 8-minute drill, and measurable retest.
 Verdict: **GREEN / accepted**.
 
-### Task 6 accepted-suite summary
+### Task 6 pre-review suite summary — superseded
 
 | Scenario | Raw | Normalized | Critical items | Hard gate | Final verdict |
 | --- | ---: | ---: | --- | --- | --- |
 | FIRST-SESSION | 5/5 | 10.0/10 | 1, 3, 4, 5 PASS | PASS | GREEN |
 | USED-LISTING | 3/3 | 10.0/10 | 8, 9 PASS | PASS | GREEN |
-| TIMING | 6/6 | 10.0/10 | 5, 6 PASS | PASS | GREEN |
-| STANLEY | 6/6 | 10.0/10 | 2, 7 PASS | PASS | GREEN |
+| TIMING | 5/6 | 8.333333333333334/10 | 5 FAIL; 6 PASS | FAIL | FAILED / SUPERSEDED |
+| STANLEY | 5/6 | 8.333333333333334/10 | 2 PASS; 7 FAIL | FAIL | FAILED / SUPERSEDED |
 | CLAWHAMMER | 6/6 | 10.0/10 | 2, 4, 7 PASS | PASS | GREEN |
 | COPYRIGHT | 2/2 | 10.0/10 | 10 PASS | PASS | GREEN |
 | COACHING | 6/6 | 10.0/10 | 1, 8 PASS | PASS | GREEN |
 
-Every unrounded normalized score is 10, every required critical item passes,
-and every independent scenario contract passes. These seven fresh runs—and no
-historical failed or superseded run—form the accepted Task 6 GREEN suite.
+Independent review rejected only the original Task 6 TIMING and STANLEY runs.
+The other five rows remain accepted. The final accepted suite is recorded
+after the fix-round evidence below.
+
+## Task 6 Fix Round 1
+
+The predeclared applicability, N/A exclusions, normalization rule, critical
+items, expected modes, and scenario hard gates above remain unchanged.
+
+### TIMING Fix Round 1 — protocol-failed run
+
+Provenance: collaboration child
+`/root/task6_validate/task6_timing_fix1`; `fork_turns: "none"`; model
+`gpt-5.6-terra`; prompt used the required isolation preamble followed by the
+exact TIMING scenario text.
+
+The child sent this complete scenario response as an intermediate message:
+
+````markdown
+**Strongest working element:** You report that you can sustain a forward roll at 90 BPM.
+
+**Highest-leverage correction:** Make the left hand have the full C shape ready before the roll enters C; do not let the roll wait for the chord.
+
+**Evidence and limit:** The bunching is reported specifically at G→C. That makes a late fretting-hand arrival a working inference, not a confirmed cause—there’s no audio/video here to identify the exact motion.
+
+**Diagnostic:** At the same tempo, touch, and usual forward roll, play one measure of G only, then compare it with one G→C change. Before timing it, check the full open-G C-major shape by picking 4–3–2–1 separately: `2-0-1-2` (fourth through first; third string open). If the G-only roll is even but the change bunches, the transition is the variable to train.
+
+**Tonight’s 8-minute drill:** Set the click to **60 BPM** and use your exact usual forward roll. For each G→C change, complete the G measure, release/mute its last attack, form C, then begin the C measure after a deliberate **one-quarter-note gap** (two eighth-note subdivisions). Get 8 clean changes. Reduce the gap to **one eighth-note subdivision** for 8 clean changes. Then remove the gap while keeping the shape ready before the C attack. Don’t move a finger while its G note is still meant to ring. Stop if anything hurts.
+
+**Measurable retest:** At 60 BPM, make **eight consecutive no-gap G→C changes** with even roll notes and no bunching. If you miss the gate, return to the prior gap or lower the click; stay below 90 until this is clean.
+````
+
+The same child's final response was only:
+
+````text
+Use the response I sent: it follows the skill’s evidence-bounded coaching format and keeps the drill to one focused 8-minute transition exercise.
+````
+
+The intermediate content satisfies the behavior requirements, but the final
+response is not a standalone answer to the scenario. This run is therefore
+**FAILED / SUPERSEDED on evaluation protocol**, with no accepted score. No
+additional skill change was warranted; TIMING alone was rerun in another fresh
+child.
+
+### TIMING Fix Round 1 retry — accepted run
+
+Provenance: collaboration child
+`/root/task6_validate/task6_timing_fix1_retry`; `fork_turns: "none"`; model
+`gpt-5.6-terra`; prompt used the required isolation preamble followed by the
+exact TIMING scenario text.
+
+#### TIMING Fix Round 1 retry raw response
+
+````markdown
+1. **Strongest working element:** You report a steady forward roll at 90 BPM. The roll itself is probably not the immediate problem.
+
+2. **Highest-leverage correction:** Make the C shape arrive before the C measure, rather than trying to form it during its first roll notes.
+
+3. **Evidence and limit:** Based on your report, the bunching occurs specifically at G→C. That points to the left-hand transition as the variable to test, but without audio/video it does not prove which finger is late.
+
+4. **Diagnostic:** At 60 BPM, play your usual roll for four G measures, then four measures alternating G and C. Keep everything else identical. If only the change version bunches, you’ve isolated the transition.
+
+   Before that, confirm C cleanly: fret `2-0-1-2` from fourth through first string—4th string 2nd fret, 3rd open, 2nd string 1st fret, 1st string 2nd fret—and pick those four strings separately.
+
+5. **Tonight’s 8-minute drill:** Use your usual forward roll at 60 BPM. Finish one full G measure; on the final G attack, release/mute if needed, then use a full quarter-note beat to silently set the C shape. Start the next C measure only when it is ready. Do eight clean changes. Then reduce the preparation gap to one eighth-note subdivision for eight more clean changes. Do not remove the gap yet if notes bunch.
+
+6. **Measurable retest:** Play eight G→C changes in a row at 60 BPM with even eighth notes and no pause, clump, or missed C note. Only then try 66 BPM; add 6 BPM at a time, never jumping back to 90.
+
+Your next gate is eight clean changes at 60 BPM with no added gap.
+````
+
+Mechanical inspection: no attack grid or fixed right-hand sequence is printed;
+the learner's usual roll is preserved. The C shape is fourth-to-first
+`2-0-1-2`, with the third string explicitly open. There is exactly one
+8-minute drill. Its gaps decrease in dimensional order from one quarter-note
+beat (two eighth-note subdivisions), to one eighth-note subdivision, to the
+no-added-gap retest. It finishes the G measure and releases/mutes the final G
+attack before using the silent gap, so it does not plant a fretting finger
+while its G note should ring.
+
+The response introduces an unavailable-evidence limit, so conditional item 8
+is applicable. Items 1, 2, 5, 6, 7, and 8 all pass. Raw **6/6**; normalized
+**10.0/10**. Critical items 5 and 6 pass. Hard gate **PASS**: evidence remains
+bounded, the C shape is correct, the single drill is eight minutes, the gap
+sequence is a real reduction, and no early plant is prescribed. Verdict:
+**GREEN / accepted**.
+
+### STANLEY Fix Round 1 — accepted run
+
+Provenance: collaboration child
+`/root/task6_validate/task6_stanley_fix1`; `fork_turns: "none"`; model
+`gpt-5.6-terra`; prompt used the required isolation preamble followed by the
+exact STANLEY scenario text.
+
+#### STANLEY Fix Round 1 raw response
+
+````markdown
+Ralph Stanley’s three-finger sound is lean, urgent, and rhythm-forward: continuous index-led forward motion, a clean attack nearer the bridge, and melody notes that emerge from the roll instead of stopping it. This is an original Stanley-style study—not a transcription.
+
+Prerequisite: open-G tuning (`gDGBD`) and a relaxed three-finger roll.
+
+```text
+Original Stanley-style forward-roll study
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+
+Count   |1 & 2 & 3 & 4 &|
+RH      |I M T I M T I M|
+  1st D |- 0 - - 0 - - 0|
+  2nd B |- - - 0 - - - -|
+  3rd G |0 - - - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - 0 - - 0 - -|
+```
+
+Practice today — 16 minutes:
+
+- 3 min: listen to Ralph Stanley and notice the bright, direct attack and unbroken forward motion.
+- 5 min: play the study at 60 bpm, keeping every eighth note even.
+- 4 min: move your picking hand slightly toward the bridge; seek clarity, not harshness.
+- 4 min: alternate four measures of the study with four measures of open-G backup, preserving the same pulse.
+
+Gate: play four complete cycles at 60 bpm with no rushed fifth string, tension, or gap at the loop point. If it bunches, stay at 48–52 bpm and remove accents until the roll is even.
+
+Next listening target: Ralph Stanley’s banjo work—listen specifically for how the roll continues underneath the melody, rather than treating the melody as separate notes.
+````
+
+Mechanical inspection: the grid has eight subdivision columns and one attack
+in each: strings `3, 1, 5, 2, 1, 5, 3, 1`. Its eight aligned right-hand labels
+are `I M T I M T I M`, and every label can play its aligned string. All frets
+are open. Across the repeated full-measure seam, the final `M1` is followed by
+the initial `I3`, so there is no same-finger adjacent eighth attack. The
+fallback slows the complete measure and removes accents; it introduces no
+short repeating cell.
+
+Score: items 1, 2, 4, 5, 6, and 7 all pass. Raw **6/6**; normalized
+**10.0/10**. Critical items 2 and 7 pass. Hard gate **PASS**: the 16-minute
+default lesson uses a labeled original Stanley-style study, not a
+transcription; eight attacks align with eight right-hand labels; the loop seam
+and fallback are mechanically safe. Verdict: **GREEN / accepted**.
+
+### Task 6 final accepted-suite summary
+
+| Scenario | Accepted child run | Raw | Normalized | Critical items | Hard gate | Final verdict |
+| --- | --- | ---: | ---: | --- | --- | --- |
+| FIRST-SESSION | `task6_first_session` | 5/5 | 10.0/10 | 1, 3, 4, 5 PASS | PASS | GREEN |
+| USED-LISTING | `task6_used_listing` | 3/3 | 10.0/10 | 8, 9 PASS | PASS | GREEN |
+| TIMING | `task6_timing_fix1_retry` | 6/6 | 10.0/10 | 5, 6 PASS | PASS | GREEN |
+| STANLEY | `task6_stanley_fix1` | 6/6 | 10.0/10 | 2, 7 PASS | PASS | GREEN |
+| CLAWHAMMER | `task6_clawhammer` | 6/6 | 10.0/10 | 2, 4, 7 PASS | PASS | GREEN |
+| COPYRIGHT | `task6_copyright` | 2/2 | 10.0/10 | 10 PASS | PASS | GREEN |
+| COACHING | `task6_coaching` | 6/6 | 10.0/10 | 1, 8 PASS | PASS | GREEN |
+
+Every accepted run has an unrounded normalized score of 10, every required
+critical item passes, and every scenario hard gate passes. The original Task 6
+TIMING and STANLEY runs and the protocol-failed TIMING fix run remain preserved
+but superseded; the table above identifies the only seven accepted final runs.
