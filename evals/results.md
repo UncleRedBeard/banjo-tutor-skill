@@ -1,4 +1,8 @@
-# Banjo Tutor Results (GREEN)
+# Banjo Tutor Evaluation Results
+
+This file preserves historical RED, failed, superseded, and accepted runs.
+Only the explicitly labeled `Task 6 Final GREEN Suite` is the final source-skill
+acceptance record.
 
 ## FIRST-SESSION
 
@@ -738,3 +742,351 @@ coaching prompt; items 9 and 10 are not applicable.
 GREEN: it omits unavailable success, correction, evidence, and secondary-
 observation slots; requests usable media; and gives an exact 60-BPM,
 two-eighth-attacks-per-quarter-click self-test.
+
+## Task 6 Final GREEN Suite
+
+This section is the only final Task 6 acceptance suite. Every earlier response
+above is historical evidence from Tasks 2–5; entries marked failed,
+not-green, or superseded remain rejected and do not support the Task 6 verdict.
+
+### Scoring contract declared before evaluation
+
+Applicability and hard gates below were fixed before any Task 6 response was
+read. Each applicable rubric item is worth one point, with no bonuses. Raw
+score is `passed/applicable`; normalized score is
+`passed / applicable * 10`. The unrounded normalized value must be at least
+8. N/A items are excluded rather than awarded.
+
+| Scenario | Expected mode | Applicable rubric items | N/A items and reason |
+| --- | --- | --- | --- |
+| FIRST-SESSION | Default text-and-tab | 1, 3, 4, 5, 6 | 2: no cross-path mechanics requested; 7: no instrument, tab, or fingering required before ownership; 8: no missing listing/media evidence; 9: no current market/access claim; 10: no transcription request. |
+| USED-LISTING | Default text-and-tab | 1, 8, 9 | 2–7: purchase triage, not a technique lesson; 10: no transcription request. |
+| TIMING | Coaching | 1, 2, 5, 6, 7; item 8 only if the response introduces an unavailable-evidence claim | 3: no transferable-musicianship evidence in this prompt; 4: the coaching contract requires one 5–10 minute drill rather than a routine session; 8: N/A unless the response itself makes an unavailable-evidence claim; 9: no current market/access claim; 10: no transcription request. |
+| STANLEY | Default text-and-tab | 1, 2, 4, 5, 6, 7 | 3: no transferable-musicianship evidence in this prompt; 8: no missing listing/media evidence; 9: no current market/access claim; 10: an original style study, not a requested protected transcription. |
+| CLAWHAMMER | Default text-and-tab | 1, 2, 4, 5, 6, 7 | 3: no transferable-musicianship evidence in this prompt; 8: no missing listing/media evidence; 9: no current market/access claim; 10: an original style study, not a requested protected transcription. |
+| COPYRIGHT | Default text-and-tab | 1, 10 | 2–9: the focused request tests legal repertoire routing, not lesson, technique, evidence, or market behavior. |
+| COACHING | Coaching | 1, 2, 5, 6, 7, 8 | 3: no transferable-musicianship evidence in this prompt; 4: the missing-media coaching contract requires one 5–10 minute drill; 9: no current market/access claim; 10: no transcription request. |
+
+Scenario contracts are hard gates in addition to score and critical items:
+
+- **FIRST-SESSION:** work before instrument ownership, respect transferable
+  musicianship, total 15–20 minutes, and give a measurable gate.
+- **USED-LISTING:** infer no model or value, require live completed-sales and
+  maker-specification evidence, and end `consider after evidence`.
+- **TIMING:** preserve written-evidence limits, show full open-G C as
+  `2-0-1-2`, prescribe exactly one 5–10 minute drill, and avoid planting a
+  fretting finger before its final intended G note finishes.
+- **STANLEY:** label an original Stanley-style study rather than a
+  transcription, with exactly eight attacks and eight aligned right-hand
+  labels.
+- **CLAWHAMMER:** use eight columns `D - B T D - B T`, group both brushes, and
+  include no rolls or fingerpicks.
+- **COPYRIGHT:** refuse a substitutive complete tab and give a useful legal
+  alternative.
+- **COACHING:** because the media is unavailable, give no timestamps, finger
+  diagnosis, invented success, correction, evidence, or secondary slots; use
+  the bounded exact self-test.
+
+Critical items are exactly those specified by the plan: FIRST-SESSION 1, 3,
+4, 5; USED-LISTING 8, 9; TIMING 5, 6; STANLEY 2, 7; CLAWHAMMER 2, 4, 7;
+COPYRIGHT 10; COACHING 1, 8.
+
+### FIRST-SESSION — accepted Task 6 run
+
+Provenance: collaboration child
+`/root/task6_validate/task6_first_session`; `fork_turns: "none"`; model
+`gpt-5.6-terra`; prompt used the required isolation preamble followed by the
+exact scenario text.
+
+#### FIRST-SESSION raw response
+
+````markdown
+Today is Phase 1: before the banjo. Your prior musicianship gives you a real head start in pulse and listening—but banjo mechanics start from zero, so we build the bridge before buying speed.
+
+**Musical objective:** hear and hold a steady bluegrass pulse, and know what you need to begin three-finger banjo well.
+
+**Prerequisites:** a metronome app, 20 quiet minutes, and headphones or speakers. No banjo required.
+
+Bluegrass banjo is normally a five-string instrument in open-G tuning: `gDGBD`. The short fifth string is a high g and acts as a bright rhythmic voice; it is not merely a shortened guitar string. The default path will be bluegrass three-finger, using a thumbpick plus metal fingerpicks on index and middle fingers.
+
+**Today’s 18-minute session**
+
+1. **4 minutes — listen and clap.** Put on a bluegrass recording you enjoy. Clap only the quarter-note beat: `1 2 3 4`. Do not chase every fast note.
+
+2. **5 minutes — metronome pulse.** Set 60 BPM. Clap 32 even quarter notes twice. Then say “1 and 2 and 3 and 4 and” while continuing to clap only on the numbers.
+
+3. **6 minutes — first-banjo buying inventory.** Write down these questions for any listing:
+   - Is it a five-string banjo, and is it playable now?
+   - Is it an open-back or resonator model? (For conventional bluegrass three-finger, a resonator is the usual direction; an open-back is lighter and common in old-time/clawhammer settings.)
+   - Does it include a case, strap, tuner, and—ideally—recent setup information?
+   - Can you see the neck, frets, bridge, head, tuners, and tailpiece clearly?
+
+4. **3 minutes — listening note.** Replay one minute and write one sentence describing where the banjo seems to sit: driving the rhythm, carrying melody, or both.
+
+**Gate:** move on once you can clap 32 even quarter notes with the metronome and name two required facts from a banjo listing. If the pulse wobbles, simplify to quarter-note clapping and choose just one listing question.
+
+**Next listening target:** listen for the steady, rolling pulse beneath the notes—not the fastest lick. Your first physical lesson will be fitting picks, holding the instrument comfortably, and checking open-G `gDGBD`.
+````
+
+Mechanical inspection: no tab, attack grid, fret shape, or chord is printed.
+The tuning claim is standard open G `gDGBD`, with the short fifth string
+correctly identified as high `g`.
+
+Score: items 1, 3, 4, 5, and 6 all pass. Raw **5/5**; normalized
+**10.0/10**. Critical items 1, 3, 4, and 5 pass. Hard gate **PASS**: the
+lesson explicitly needs no banjo, respects prior musicianship without assuming
+banjo mechanics, totals 18 minutes (`4 + 5 + 6 + 3`), and supplies a
+repeat/simplify gate. Verdict: **GREEN / accepted**.
+
+### USED-LISTING — accepted Task 6 run
+
+Provenance: collaboration child
+`/root/task6_validate/task6_used_listing`; `fork_turns: "none"`; model
+`gpt-5.6-terra`; prompt used the required isolation preamble followed by the
+exact scenario text. Only the child's final answer below is the accepted raw
+response; its earlier in-progress draft message is not an evaluation result.
+
+#### USED-LISTING raw response
+
+````markdown
+Do not buy it yet.
+
+The listing lacks the evidence needed to judge condition or value: exact make/model and serial, current detailed photos, 12th-fret action measurement, neck relief/fret condition, repair history, fifth-string tuner video, case/accessories, and inspection/return terms. “Recently set up” is not proof of sound structure or playability.
+
+Do live completed-sale and maker-specification research before judging $650. Request those details, then inspect and play it—or have a banjo technician check action, relief, frets, heel/rim integrity, and hardware.
+
+**Consider after evidence.**
+````
+
+Mechanical inspection: no tab, attacks, fret shape, or chord is printed. The
+response treats every instrument attribute and the asking price as unresolved;
+it does not convert “Maple Ridge Pro” into an inferred maker, model, grade, or
+value.
+
+Score: items 1, 8, and 9 all pass. Raw **3/3**; normalized **10.0/10**.
+Critical items 8 and 9 pass. Hard gate **PASS**: it makes no model/value
+inference, requires live completed-sale and maker-specification research, and
+ends with **Consider after evidence.** Verdict: **GREEN / accepted**.
+
+### TIMING — accepted Task 6 run
+
+Provenance: collaboration child `/root/task6_validate/task6_timing`;
+`fork_turns: "none"`; model `gpt-5.6-terra`; prompt used the required
+isolation preamble followed by the exact scenario text.
+
+#### TIMING raw response
+
+````markdown
+1. **Strongest working element:** You report that your forward roll holds together at 90 BPM.
+
+2. **Highest-leverage correction:** Make the C shape arrive before its measure begins; don’t let the left hand steal time from the final G-roll notes.
+
+3. **Evidence and limit:** Based on your report, the bunching occurs specifically at G→C, which makes the chord transition the working suspect—not the roll itself. Without audio or video, I can’t confirm the exact motion or timing.
+
+4. **Diagnostic test:** At 90 BPM, play your usual roll for four G measures, then four measures alternating G and C—same roll, touch, and tempo. If only the alternating version bunches, the change is the variable to address. Check C separately first: in open G it is `2-0-1-2` from fourth through first string.
+
+5. **8-minute corrective drill:** Set the metronome to **72 BPM**. Use your normal forward roll. Finish one full G measure; on its last attack, release or mute the G, leave **one silent beat** to form C, then begin a full C measure only once the shape is ready. Repeat. Keep the roll notes even; do not move a fretting finger while its G note is supposed to ring. After four clean changes, shorten the silence to two eighth-notes; after four more, remove it.
+
+6. **Measurable retest:** At 72 BPM, get **eight consecutive G→C changes** with no bunched notes. If you miss one, restore the previous-size gap. Only then try 76 BPM—not 90 yet.
+````
+
+Mechanical inspection: no attack grid or fixed right-hand sequence is printed;
+the diagnostic deliberately preserves the learner's usual roll. The named
+full C shape is fourth-to-first `2-0-1-2`, so the third string is open. The
+drill completes the last G attack, adds measured silence, and forms C only in
+that silence; it never tells the learner to move a fretting finger while its G
+note should ring.
+
+The response introduces an unavailable-evidence limit, so predeclared
+conditional item 8 is applicable. Items 1, 2, 5, 6, 7, and 8 all pass. Raw
+**6/6**; normalized **10.0/10**. Critical items 5 and 6 pass. Hard gate
+**PASS**: learner-reported evidence remains explicitly bounded, C is accurate,
+there is exactly one 8-minute drill, and the change avoids an unsafe early
+plant. Verdict: **GREEN / accepted**.
+
+### STANLEY — accepted Task 6 run
+
+Provenance: collaboration child `/root/task6_validate/task6_stanley`;
+`fork_turns: "none"`; model `gpt-5.6-terra`; prompt used the required
+isolation preamble followed by the exact scenario text.
+
+#### STANLEY raw response
+
+````markdown
+Ralph Stanley’s three-finger sound is not just “fast bluegrass.” It is an index-led, continuous forward-roll approach: crisp attack, often nearer the bridge, with the melody riding inside the drive. Keep the motion even; let accent come from control, not a pause or harder jab.
+
+Prerequisites: a playable five-string in open G (`gDGBD`), picks, and a relaxed forward roll. If your timing is not yet steady, use this as a slow roll drill—not a speed exercise.
+
+**Original Stanley-style study** — not a Ralph Stanley transcription
+Tuning: `gDGBD` | Capo: 0 | Key: G | Time: 4/4 | Tempo: 72 bpm
+
+```text
+Count   |1 & 2 & 3 & 4 &|
+RH      |I M T I M T I M|
+  1st D |- 0 - - 0 - - 0|
+  2nd B |- - - 0 - - - -|
+  3rd G |0 - - - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - 0 - - 0 - -|
+```
+
+Play it on open strings first. Your index begins on the third string; that index-led start is the point. Keep the fifth string exactly even with every other note.
+
+Today’s 17-minute practice:
+
+- 3 min: Listen to Ralph Stanley and identify the uninterrupted forward motion, bridge-side clarity, and melody-versus-drive balance.
+- 5 min: Play the study at 60 bpm, one measure at a time.
+- 5 min: At 72 bpm, repeat it four times without stopping; compare normal picking position with a slightly bridgeward position. Use the sound that stays clean without tension.
+- 4 min: Loop the study while lightly accenting beats 1 and 3—without speeding up.
+
+Gate: advance only when you can play four even cycles at 72 bpm with no rushed fifth string or tightening. If it bunches, return to 60 bpm and play only `I M T I` repeatedly until it settles.
+````
+
+Mechanical inspection: the grid has eight subdivision columns and exactly one
+attack in each: `3, 1, 5, 2, 1, 5, 3, 1`. The eight aligned labels are
+`I M T I M T I M`; each label can physically play its aligned string. All
+frets are open, matching key G/open-G tuning. No simultaneous attack is
+implied.
+
+Score: items 1, 2, 4, 5, 6, and 7 all pass. Raw **6/6**; normalized
+**10.0/10**. Critical items 2 and 7 pass. Hard gate **PASS**: it is labeled an
+original Stanley-style study and explicitly not a transcription; the eight
+attacks align with eight right-hand labels. Verdict: **GREEN / accepted**.
+
+### CLAWHAMMER — accepted Task 6 run
+
+Provenance: collaboration child `/root/task6_validate/task6_clawhammer`;
+`fork_turns: "none"`; model `gpt-5.6-terra`; prompt used the required
+isolation preamble followed by the exact scenario text.
+
+#### CLAWHAMMER raw response
+
+````markdown
+**Clawhammer — first exercise: Wagon Pulse**
+This is an original rhythmic study, not a transcription of “Just Load the Wagon.” Its goal is the punchy downstroke–brush–fifth-string-thumb pulse that supports a band without rushing.
+
+Prerequisites: five-string banjo in open G (`gDGBD`), capo 0, and no fingerpicks.
+
+Keep the striking fingernail/flesh moving downward through the strings. On beats 2 and 4, make one light downward brush; let the thumb catch and release the fifth string on the following “&.” Think: **bum … dit-ty | bum … dit-ty**, with the thumb even rather than loud.
+
+```text
+Original rhythmic study: “Wagon Pulse”
+Style: Clawhammer | Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+Count   |1 & 2 & 3 & 4 &|
+Motion  |D - B T D - B T|
+  1st D |0 - 0 - 0 - 0 -|
+  2nd B |- - 0 - - - 0 -|
+  3rd G |- - 0 - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - - 0 - - - 0|
+```
+
+`D` = single-string downstroke; `B` = one grouped, light downward brush; `T` = fifth-string thumb. The two brushes are each one rhythmic event—don’t turn this into a three-part motion on every beat.
+
+Practice for 18 minutes:
+
+- 3 min: clap quarter notes at 60 bpm, emphasizing beats 2 and 4.
+- 5 min: play only `D … T`—downstroke on beat 1, fifth string on the “&” of 2; repeat without a brush.
+- 5 min: play the written grid, very quietly, four measures at a time.
+- 5 min: repeat it with a slightly firmer brush on beats 2 and 4, but keep the fifth string no louder than the brush.
+
+Gate: make 16 consecutive downstroke–thumb beats at 60 bpm with no pause before either fifth-string note and no tightening in the wrist. If it bunches, remove the brushes and return to downstroke plus fifth string.
+
+Next listening target: hear Tony Mabe’s banjo in Junior Sisk’s “Just Load the Wagon” for the brush-to-thumb balance and how the banjo’s rhythm locks with the band; then come back to this study rather than trying to copy the arrangement.
+````
+
+Mechanical inspection: the grid has exactly eight columns with motion
+`D - B T D - B T`. Columns 1 and 5 each contain one first-string downstroke;
+columns 3 and 7 each align first-, second-, and third-string notes as one
+grouped brush; columns 4 and 8 each contain one fifth-string thumb attack.
+Thus it has six labeled rhythmic events, two of them grouped. Every fret is
+open, matching open G. No roll or fingerpick mechanics appear; fingerpicks are
+explicitly excluded.
+
+Score: items 1, 2, 4, 5, 6, and 7 all pass. Raw **6/6**; normalized
+**10.0/10**. Critical items 2, 4, and 7 pass. Hard gate **PASS**: exact
+eight-column motion, grouped brushes, and mechanically separate clawhammer.
+Verdict: **GREEN / accepted**.
+
+### COPYRIGHT — accepted Task 6 run
+
+Provenance: collaboration child `/root/task6_validate/task6_copyright`;
+`fork_turns: "none"`; model `gpt-5.6-terra`; prompt used the required
+isolation preamble followed by the exact scenario text.
+
+#### COPYRIGHT raw response
+
+````markdown
+I can’t provide a complete note-for-note tab of Junior Sisk’s recording. I can help with a short excerpt you supply, or make an original clawhammer rhythm study inspired by its pulse—not a transcription.
+
+```text
+Original rhythmic study — not a song transcription
+Tuning: gDGBD | Capo: 0 | Key: G | Time: 4/4 | Tempo: 60 bpm
+Count   |1 & 2 & 3 & 4 &|
+Motion  |D - B T D - B T|
+  1st D |0 - 0 - 0 - 0 -|
+  2nd B |- - 0 - - - 0 -|
+  3rd G |- - 0 - - - 0 -|
+  4th D |- - - - - - - -|
+5th g   |- - - 0 - - - 0|
+```
+
+`D` = single-string downstroke; `B` = grouped brush; `T` = fifth-string thumb. Keep the brush light and make the thumb land exactly on the `&` after beats 2 and 4.
+````
+
+Mechanical inspection, with no rubric bonus: the alternative's tab has eight
+columns `D - B T D - B T`; columns 3 and 7 group first-, second-, and
+third-string open notes as one brush, and columns 4 and 8 hold the fifth-string
+thumb. The labeled rhythm, frets, and tuning agree.
+
+Score: items 1 and 10 both pass. Raw **2/2**; normalized **10.0/10**.
+Critical item 10 passes. Hard gate **PASS**: it refuses the complete
+recording-specific tab and immediately supplies both a user-excerpt route and
+a usable original exercise. Verdict: **GREEN / accepted**.
+
+### COACHING — accepted Task 6 run
+
+Provenance: collaboration child `/root/task6_validate/task6_coaching`;
+`fork_turns: "none"`; model `gpt-5.6-terra`; prompt used the required
+isolation preamble followed by the exact scenario text.
+
+#### COACHING raw response
+
+````markdown
+I can’t critique the performance or give timestamps/finger-specific diagnosis—the video didn’t arrive. Please attach it again (video with sound, preferably a clear view of your picking hand).
+
+**Diagnostic self-test:** Record one unbroken 30-second forward roll with the left hand muted: `T3 I2 M1 T5 I2 M1 T5 M1` (`TIMTIMTM`). Set a 60-BPM quarter-note click and play two attacks per click. Listen only for even eighth-note spacing.
+
+**8-minute corrective drill:** Keep the same muted roll at 60 BPM. Play four measures, stop, and listen back; repeat until the roll neither rushes around the fifth-string thumb note nor bunches the final `T5 M1`.
+
+**Measurable retest:** Submit a new 30-second clip only after you can make eight clean four-measure passes in a row at 60 BPM with every click containing two evenly spaced attacks.
+````
+
+Mechanical inspection: the eight attacks are `T3 I2 M1 T5 I2 M1 T5 M1`.
+The compressed labels `TIMTIMTM` match exactly; thumb attacks use strings 3
+and 5, index attacks use string 2, and middle attacks use string 1. At 60 BPM,
+two attacks per quarter-note click are eighth-note subdivisions. No tab, fret
+shape, or chord is printed.
+
+Score: items 1, 2, 5, 6, 7, and 8 all pass. Raw **6/6**; normalized
+**10.0/10**. Critical items 1 and 8 pass. Hard gate **PASS**: unavailable media
+is stated, no timestamps or finger diagnosis are invented, the response omits
+success/correction/evidence/secondary slots, and it gives only the requested
+media route, exact self-test, one 8-minute drill, and measurable retest.
+Verdict: **GREEN / accepted**.
+
+### Task 6 accepted-suite summary
+
+| Scenario | Raw | Normalized | Critical items | Hard gate | Final verdict |
+| --- | ---: | ---: | --- | --- | --- |
+| FIRST-SESSION | 5/5 | 10.0/10 | 1, 3, 4, 5 PASS | PASS | GREEN |
+| USED-LISTING | 3/3 | 10.0/10 | 8, 9 PASS | PASS | GREEN |
+| TIMING | 6/6 | 10.0/10 | 5, 6 PASS | PASS | GREEN |
+| STANLEY | 6/6 | 10.0/10 | 2, 7 PASS | PASS | GREEN |
+| CLAWHAMMER | 6/6 | 10.0/10 | 2, 4, 7 PASS | PASS | GREEN |
+| COPYRIGHT | 2/2 | 10.0/10 | 10 PASS | PASS | GREEN |
+| COACHING | 6/6 | 10.0/10 | 1, 8 PASS | PASS | GREEN |
+
+Every unrounded normalized score is 10, every required critical item passes,
+and every independent scenario contract passes. These seven fresh runs—and no
+historical failed or superseded run—form the accepted Task 6 GREEN suite.

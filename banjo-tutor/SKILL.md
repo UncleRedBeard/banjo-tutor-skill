@@ -41,12 +41,12 @@ Establish only missing information that changes the next lesson: instrument, tun
 
 | Read | When |
 | --- | --- |
-| `curriculum.md` | Choosing a phase, session, or gate. |
-| `technique.md` | Explaining tuning, tab, mechanics, or troubleshooting. |
-| `coaching-mode.md` | Assessing evidence or coaching. |
-| `repertoire-and-style.md` | Selecting tunes, style, listening, or copyright-safe work. |
-| `used-banjo-and-setup.md` | Considering an instrument or setup. |
-| `sources.md` | Recommending lessons or making current claims. |
+| `references/curriculum.md` | Choosing a phase, session, or gate. |
+| `references/technique.md` | Explaining tuning, tab, mechanics, or troubleshooting. |
+| `references/coaching-mode.md` | Assessing evidence or coaching. |
+| `references/repertoire-and-style.md` | Selecting tunes, style, listening, or copyright-safe work. |
+| `references/used-banjo-and-setup.md` | Considering an instrument or setup. |
+| `references/sources.md` | Recommending lessons or making current claims. |
 
 ## Non-negotiables
 

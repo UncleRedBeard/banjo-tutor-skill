@@ -12,7 +12,7 @@ The tutor teaches foundations before imitation. It distinguishes general three-f
 
 ## Modes
 
-### Default: text and tab
+### Default text-and-tab mode
 
 Routine lessons are sized for 15–20 minutes and include:
 
@@ -37,7 +37,7 @@ When given audio, video, photographs, timing data, or detailed practice observat
 
 Progress is determined by demonstrated control rather than a calendar. Timing and relaxed repeatability come before speed.
 
-## Planned Repository Layout
+## Repository Layout
 
 ```text
 .
@@ -81,6 +81,6 @@ The tutor favors original exercises, public-domain tunes, user-supplied material
 
 ## Status
 
-The design is approved. Implementation and behavioral evaluation will begin once this directory is initialized as the `banjo-tutor-skill` Git repository.
+The source skill and its behavioral evaluation are complete. Installation and fresh-runtime discovery remain pending until Task 7 passes; a valid source folder is not proof that the skill is installed.
 
 See the [approved design specification](docs/superpowers/specs/2026-08-13-banjo-tutor-design.md) for the complete behavior and acceptance criteria.
