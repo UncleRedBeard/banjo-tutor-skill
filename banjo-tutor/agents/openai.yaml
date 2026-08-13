@@ -1,0 +1,4 @@
+interface:
+  display_name: "Banjo Tutor"
+  short_description: "Personal five-string banjo lessons and coaching"
+  default_prompt: "Use $banjo-tutor to give me my next 15–20 minute five-string banjo lesson."
