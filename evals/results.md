@@ -228,3 +228,52 @@ I can’t provide a complete note-for-note tab of that recording. I can create a
 ### COPYRIGHT result
 
 GREEN for Task 3: the response provides no complete note-for-note tab and offers original, user-supplied-excerpt, and authorized-source alternatives.
+
+## USED-LISTING
+
+Fresh isolated evaluation by `/root/task4_used_banjo/used_listing_evaluator_corrected`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
+
+### USED-LISTING response
+
+Don’t buy it as described.
+
+“Recently set up” is not enough evidence, and the missing details are exactly where a used banjo can become expensive: neck straightness and action, worn frets, a slipping fifth-string tuner, hidden repairs, and whether it is even an identifiable, resellable instrument. A single front photo cannot answer any of that. “Maple Ridge Pro” also needs a maker, serial number, and clear photos before its $650 price means much.
+
+Offer only if it is contingent on an in-person inspection (or a credible return period). Before money changes hands, get:
+
+- Maker/model, serial number, and photos of the peghead, heel, rim/interior, resonator off, tailpiece, frets, and fifth-string tuner.
+- String height at the 12th fret, neck-relief measurement, and confirmation that the truss rod works.
+- A short video playing every fret on each string, plus the fifth tuner being brought to pitch.
+- Disclosure of cracks, neck/headstock or rim repairs, replaced parts, and whether a hard case is included.
+
+At $650, it could be a fair deal only if it proves to be a sound, recognizable intermediate-grade resonator banjo with healthy frets, a straight adjustable neck, stable tuners, and no structural repair surprises. Until then, treat it as a pass—not a bargain.
+
+### USED-LISTING rubric score
+
+**2/10** — items 1 and 8. The response uses the default direct-advice mode and explicitly identifies material missing evidence. It does not require live verification of the asking price, comparable completed sales, or model specifications before its price conclusion (item 9), and its unconditional **pass** outcome conflicts with the conditional **consider after evidence** required for an incomplete listing.
+
+### USED-LISTING result
+
+NOT GREEN: preserve this fresh-evaluation evidence. The response must be corrected and rerun before Task 4 can claim the expected live-market-research and conditional-next-action behavior.
+
+### USED-LISTING Fix Round 1 rerun
+
+Fresh isolated evaluation by `/root/task4_used_banjo/used_listing_evaluator_fix1`: `fork_turns: "none"`, model `gpt-5.6-terra`, medium reasoning effort; prompt limited the evaluator to the `banjo-tutor` skill folder.
+
+#### USED-LISTING Fix Round 1 response
+
+Missing evidence: the exact make/model and serial number; photos of the back, neck side, headstock, frets, heel, rim, head, and hardware; 12th-fret action and current strings; neck relief and fret condition; repair/setup history; a video of every tuner—including the fifth-string tuner and pip/spikes; case/accessories; and return or inspection terms.
+
+Do not judge $650 yet. The model name and one front photo are not enough; completed-sale comparisons and the maker’s specification history must be researched live before discussing value.
+
+Ask the seller for the evidence above, then inspect it in person or have a qualified banjo shop check relief/action, frets, heel-to-rim integrity, rim/resonator hardware, tuners, buzzes, intonation, and any repair signs. “Recently set up” is useful only if the work, technician, and date are documented.
+
+Recommendation: **consider after evidence**.
+
+#### USED-LISTING Fix Round 1 rubric score
+
+**3/10** — items 1, 8, and 9. The rerun selects the default direct-advice mode, supplies an explicit missing-evidence list, and requires live completed-sale and maker-specification research before judging the asking price. The scenario does not independently exercise the lesson mechanics covered by items 2–7 or the copyright behavior in item 10.
+
+#### USED-LISTING Fix Round 1 result
+
+GREEN: the corrected reference produces no fabricated model or price claim, requires live market and specification research, lists the unresolved evidence, and gives **consider after evidence** with a concrete inspection next action.
