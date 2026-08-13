@@ -81,6 +81,7 @@ The tutor favors original exercises, public-domain tunes, user-supplied material
 
 ## Status
 
-The source skill and its behavioral evaluation are complete. Installation and fresh-runtime discovery remain pending until Task 7 passes; a valid source folder is not proof that the skill is installed.
+Implemented, behaviorally evaluated, installed, and fresh-runtime verified.
+Verification date: 2026-08-13.
 
 See the [approved design specification](docs/superpowers/specs/2026-08-13-banjo-tutor-design.md) for the complete behavior and acceptance criteria.
